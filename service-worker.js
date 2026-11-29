@@ -1,10 +1,10 @@
 /*
-  عامل خدمة موسوعة السلجوقي — التخزين الشامل v43
+  عامل خدمة موسوعة السلجوقي — التخزين الشامل v45
   - يخزن الملفات الأساسية كلّاً على حدة حتى لا يفشل التخزين بسبب ملف واحد مفقود.
   - يحفظ كل صفحة/مقال/فهرس يزوره المستخدم من النطاق نفسه.
   - زر التنزيل وجرس التحديث يحفظان كامل قائمة المحتوى في Cache Storage.
 */
-const CACHE_VERSION = 'suljuki-v44';
+const CACHE_VERSION = 'suljuki-v45';
 const MOST_READ_CACHE = 'suljuki-most-read-persistent-v1';
 const MOST_READ_PATHS = ['/qa/most-read.json', '/articles/most-read.json'];
 const CORE_ASSETS = [
