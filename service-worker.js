@@ -3,6 +3,7 @@
   - يخزن الملفات الأساسية كلّاً على حدة حتى لا يفشل التخزين بسبب ملف واحد مفقود.
   - يحفظ كل صفحة/مقال/فهرس يزوره المستخدم من النطاق نفسه.
   - زر التنزيل وجرس التحديث يحفظان كامل قائمة المحتوى في Cache Storage.
+  - الصفحة الرئيسية وخريطة الموقع تُجلب من الشبكة أولاً (فيظهر الجديد دائماً)، وصفحات الأسئلة تُحدَّث في الخلفية؛ ولا يُمسح الكاش عند إضافة محتوى جديد.
 */
 const CACHE_VERSION = 'suljuki-v47';
 const MOST_READ_CACHE = 'suljuki-most-read-persistent-v1';
@@ -78,6 +79,44 @@ self.addEventListener('fetch', (event) => {
         if (saved) return saved;
         throw error;
       }
+    })());
+    return;
+  }
+
+  // الصفحة الرئيسية وخريطة الموقع: الشبكة أولاً حتى تظهر الأسئلة والمقالات الجديدة، ثم النسخة المخزنة عند انقطاع الاتصال.
+  const path = url.pathname;
+  if (path.endsWith('/') || path.endsWith('/index.html') || path.endsWith('/sitemap-page.html')) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_VERSION);
+      const refresh = fetch(request, {cache:'no-store'}).then(async (response) => {
+        if (response && response.ok) await cache.put(request, response.clone());
+        return response;
+      });
+      refresh.catch(() => {});
+      try {
+        return await Promise.race([refresh, new Promise((resolve, reject) => setTimeout(reject, 4000))]);
+      } catch (error) {
+        const saved = await cache.match(request, {ignoreSearch:true});
+        if (saved) return saved;
+        return refresh;
+      }
+    })());
+    return;
+  }
+
+  // صفحات الأسئلة: تُعرض المخزنة فوراً وتُحدَّث نسختها في الخلفية لتظهر التعديلات في الزيارة التالية.
+  if (/\/qa\/\d+\.html$/.test(path)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_VERSION);
+      const cached = await cache.match(request, {ignoreSearch:true});
+      const refresh = fetch(request, {cache:'no-cache'}).then(async (response) => {
+        if (response && response.ok) await cache.put(request, response.clone());
+        return response;
+      }).catch(() => null);
+      if (cached) { event.waitUntil(refresh); return cached; }
+      const fresh = await refresh;
+      if (fresh) return fresh;
+      throw new Error('offline');
     })());
     return;
   }
