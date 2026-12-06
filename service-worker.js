@@ -1,11 +1,12 @@
 /*
-  عامل خدمة موسوعة السلجوقي — التخزين الشامل v47
+  عامل خدمة موسوعة السلجوقي — التخزين الدائم
   - يخزن الملفات الأساسية كلّاً على حدة حتى لا يفشل التخزين بسبب ملف واحد مفقود.
   - يحفظ كل صفحة/مقال/فهرس يزوره المستخدم من النطاق نفسه.
   - زر التنزيل وجرس التحديث يحفظان كامل قائمة المحتوى في Cache Storage.
-  - الصفحة الرئيسية وخريطة الموقع تُجلب من الشبكة أولاً (فيظهر الجديد دائماً)، وصفحات الأسئلة تُحدَّث في الخلفية؛ ولا يُمسح الكاش عند إضافة محتوى جديد.
+  - كل شيء يُجلب من الشبكة أولاً (فيظهر الجديد دائماً: مقال جديد، مقال معدّل، مقال مستبدل بنفس الرقم، أسئلة وأجوبة، فهارس)، وتبقى النسخة المخزنة للعمل دون إنترنت.
+  - الكاش دائم: لا يُمسح ولا يُعاد تنزيل المحتوى القديم عند تحديث هذا الملف. لا تغيّر اسم CACHE_VERSION أبداً.
 */
-const CACHE_VERSION = 'suljuki-v47';
+const CACHE_VERSION = 'suljuki-v47'; // ثابت للأبد — لا يُغيَّر
 const MOST_READ_CACHE = 'suljuki-most-read-persistent-v1';
 const MOST_READ_PATHS = ['/qa/most-read.json', '/articles/most-read.json'];
 const CORE_ASSETS = [
@@ -33,8 +34,21 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
+    // ننقل ما في أي كاش قديم إلى الكاش الدائم قبل حذفه، فلا يفقد المستخدم مقالاته المخزنة.
     const keys = await caches.keys();
-    await Promise.all(keys.filter((key) => key.startsWith('suljuki-v') && key !== CACHE_VERSION).map((key) => caches.delete(key)));
+    const current = await caches.open(CACHE_VERSION);
+    for (const key of keys.filter((k) => k.startsWith('suljuki-v') && k !== CACHE_VERSION)) {
+      try {
+        const old = await caches.open(key);
+        for (const req of await old.keys()) {
+          if (!(await current.match(req))) {
+            const res = await old.match(req);
+            if (res) await current.put(req, res);
+          }
+        }
+        await caches.delete(key);
+      } catch (error) {}
+    }
     await self.clients.claim();
   })());
 });
@@ -83,56 +97,22 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // الصفحة الرئيسية وخريطة الموقع: الشبكة أولاً حتى تظهر الأسئلة والمقالات الجديدة، ثم النسخة المخزنة عند انقطاع الاتصال.
-  const path = url.pathname;
-  if (path.endsWith('/') || path.endsWith('/index.html') || path.endsWith('/sitemap-page.html')) {
-    event.respondWith((async () => {
-      const cache = await caches.open(CACHE_VERSION);
-      const refresh = fetch(request, {cache:'no-store'}).then(async (response) => {
-        if (response && response.ok) await cache.put(request, response.clone());
-        return response;
-      });
-      refresh.catch(() => {});
-      try {
-        return await Promise.race([refresh, new Promise((resolve, reject) => setTimeout(reject, 4000))]);
-      } catch (error) {
-        const saved = await cache.match(request, {ignoreSearch:true});
-        if (saved) return saved;
-        return refresh;
-      }
-    })());
-    return;
-  }
-
-  // صفحات الأسئلة: تُعرض المخزنة فوراً وتُحدَّث نسختها في الخلفية لتظهر التعديلات في الزيارة التالية.
-  if (/\/qa\/\d+\.html$/.test(path)) {
-    event.respondWith((async () => {
-      const cache = await caches.open(CACHE_VERSION);
-      const cached = await cache.match(request, {ignoreSearch:true});
-      const refresh = fetch(request, {cache:'no-cache'}).then(async (response) => {
-        if (response && response.ok) await cache.put(request, response.clone());
-        return response;
-      }).catch(() => null);
-      if (cached) { event.waitUntil(refresh); return cached; }
-      const fresh = await refresh;
-      if (fresh) return fresh;
-      throw new Error('offline');
-    })());
-    return;
-  }
-
+  // كل ما عدا ما سبق: الشبكة أولاً (مع التحقق بـ ETag فلا يُعاد تنزيل ما لم يتغيّر)،
+  // وإن تأخرت الشبكة أكثر من 5 ثوانٍ أو انقطعت تُعرض النسخة المخزنة، والتحديث يكمل في الخلفية.
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_VERSION);
     const cached = await cache.match(request, {ignoreSearch:true});
-    if (cached) return cached;
-    try {
-      const response = await fetch(request);
+    const refresh = fetch(request, {cache:'no-cache'}).then(async (response) => {
       if (response && response.ok) await cache.put(request, response.clone());
       return response;
+    });
+    event.waitUntil(refresh.catch(() => {}));
+    if (!cached) return refresh;
+    try {
+      const response = await Promise.race([refresh, new Promise((resolve, reject) => setTimeout(reject, 5000))]);
+      return response.ok ? response : cached;
     } catch (error) {
-      const fallback = await cache.match(request, {ignoreSearch:true});
-      if (fallback) return fallback;
-      throw error;
+      return cached;
     }
   })());
 });
