@@ -429,9 +429,12 @@ footer .fb span{color:var(--x-hero-ink);}
 /* العبارة الجامعة والدعاء والتوقيع */
 .x-pull{margin:1.6rem 0;padding:1.2rem 1.4rem;text-align:center;background:var(--n-verse);color:var(--n-verse-ink);border-radius:2rem;box-shadow:0 10px 24px -12px var(--n-shadow);}
 .x-pull .x-p{color:var(--n-verse-ink);margin:0 0 .5rem;}.x-pull .x-p:last-child{margin:0;}
-.x-dua{position:relative;margin:2.4rem 0 1rem;padding:2.6rem clamp(1rem,4vw,2rem) 1.4rem;text-align:center;background:var(--n-dua-a);color:var(--n-dua-ink);border-radius:6rem 6rem 1.4rem 1.4rem / 4rem 4rem 1.4rem 1.4rem;box-shadow:0 18px 36px -18px var(--n-shadow);}
-.x-dua .x-p{color:var(--n-dua-ink);margin:0;}
-.x-dua::before{content:"";position:absolute;top:-1.5rem;left:50%;width:2.9rem;height:2.9rem;margin-left:-1.45rem;border-radius:50%;background:var(--ico-dua) center/60% no-repeat,var(--n-r2);border:3px solid var(--n-gold);}
+/* صندوق الدعاء: إطار زخرفي مزدوج، ألوانه ثابتة في الأوضاع الثلاثة (تباين AAA: أبيض/وردي على كحلي داكن) */
+.x-dua{position:relative;margin:3.2rem 0 1.2rem;padding:3.2rem clamp(1.3rem,5vw,2.6rem) 1.8rem;text-align:center;background:linear-gradient(180deg,var(--n-dua-a),var(--n-dua-b));color:var(--n-dua-ink);border:3px solid var(--n-gold);border-radius:6rem 6rem 1.6rem 1.6rem / 4rem 4rem 1.6rem 1.6rem;box-shadow:0 0 0 5px var(--n-dua-b),0 0 0 7px var(--n-gold),0 0 0 9px var(--n-dua-b),0 20px 38px -18px var(--n-shadow);}
+.x-dua::after{content:"";position:absolute;inset:.6rem;border:1.5px solid var(--n-gold);border-radius:5.3rem 5.3rem 1rem 1rem / 3.5rem 3.5rem 1rem 1rem;pointer-events:none;}
+.x-dua .x-p{position:relative;z-index:1;color:var(--n-dua-ink);margin:0;font-family:'Amiri','Noto Naskh Arabic',serif;font-weight:700;font-size:1.22em;line-height:2.15;text-wrap:balance;}
+.x-dua .x-p::after{content:"";display:block;height:1.5rem;margin:1.1rem auto 0;background:var(--n-star-light) center/1.5rem 1.5rem repeat-x;max-width:11rem;}
+.x-dua::before{content:"";position:absolute;z-index:2;top:-1.7rem;left:50%;width:3.1rem;height:3.1rem;margin-left:-1.55rem;border-radius:50%;background:var(--ico-dua) center/60% no-repeat,var(--n-r2);border:3px solid var(--n-gold);box-shadow:0 0 0 4px var(--n-dua-b);}
 /* القسم الختامي الداكن */
 .x-sec--end{--r:var(--n-r1);--n-pt-bg:var(--n-end-box);--n-pt-bd:var(--n-end-bd);--n-ink:var(--n-end-ink);--n-head:var(--n-end-ink);--n-rule:var(--n-end-bd);--n-q-bg:var(--n-end-box);--n-q-bd:var(--n-end-bd);--ico-q:var(--ico-q-d);--n-ca-bg:var(--n-end-box);--n-ca-bd:var(--n-end-bd);--ico-ca:var(--ico-ca-d);--n-ij-bg:var(--n-end-box);--n-ij-bd:var(--n-end-bd);--ico-ij:var(--ico-ij-d);--n-hd-bg:var(--n-end-box);--n-hd-bd:var(--n-end-bd);margin:.8rem .6rem .6rem;padding-bottom:clamp(1.6rem,4vw,2.4rem);background:var(--n-end-a);color:var(--n-end-ink);border-top:8px solid var(--n-end-b);border-radius:2rem;}
 .x-sec--end .x-p--lead::before{background:var(--n-end-bd);}
@@ -508,24 +511,25 @@ footer{box-shadow:inset 0 5px 0 0 var(--n-gold);}
 
 </style>
 <style id="article-navigation-styles">
-/* التنقل بين المقالات — ألوان الأوضاع الثلاثة من متغيرات المقال نفسه */
-.pn-nav{--pn-bg:var(--x-surface);--pn-card:var(--x-surface2);--pn-ink:var(--x-ink);--pn-head:var(--x-head);--pn-edge:var(--x-rule);
+/* التنقل بين المقالات — ألوان مقالها المشبعة، وتباين نصوصها يحقق معيار WCAG AAA (7:1 فأكثر) في الأوضاع الثلاثة */
+.pn-nav{--pn-bg1:#041162;--pn-bg2:#041162;--pn-text:#FFFFFF;--pn-acc:#FF888A;--pn-card-ink:#030D4A;--pn-hover-bg:#FFFFFF;--pn-hover-ink:#041162;
   direction:rtl;width:100%;box-sizing:border-box;margin:26px auto;padding:22px;
-  border:2px solid var(--pn-edge);border-radius:18px;background:var(--pn-bg);color:var(--pn-ink);
-  box-shadow:0 8px 26px rgba(0,0,0,.10);scroll-margin-top:60px}
+  border:3px solid var(--pn-acc);border-radius:18px;background:linear-gradient(135deg,var(--pn-bg1),var(--pn-bg2));color:var(--pn-text);
+  box-shadow:0 10px 28px rgba(0,0,0,.28);scroll-margin-top:60px}
 .pn-nav *{box-sizing:border-box}
-.pn-title{margin:0 0 16px;padding:0 0 12px;border-bottom:2px solid var(--pn-edge);color:var(--pn-head);
+.pn-title{margin:0 0 16px;padding:0 0 12px;border-bottom:3px solid var(--pn-acc);color:var(--pn-text);
   font-family:'Amiri','Noto Naskh Arabic',serif;font-size:clamp(1.3rem,1.05rem + .8vw,1.7rem);line-height:1.7;font-weight:900;text-align:center;display:block}
 .pn-title::before,.pn-title::after{content:none!important}
 .pn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .pn-link{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0;min-height:112px;padding:16px 18px;
-  border:2px solid var(--pn-edge);border-radius:14px;background:var(--pn-card);color:var(--pn-ink);text-decoration:none;
-  line-height:1.9;text-align:right;overflow-wrap:anywhere;word-break:break-word;transition:transform .2s ease,border-color .2s ease}
-a.pn-link:hover{border-color:var(--pn-head);transform:translateY(-2px)}
-a.pn-link:focus-visible{outline:3px solid var(--pn-head);outline-offset:4px}
-.pn-pending{border-style:dashed}
-.pn-label{display:block;color:var(--pn-head);font-family:'Cairo','Noto Naskh Arabic',sans-serif;font-size:.95rem;font-weight:900}
-.pn-name{display:block;color:var(--pn-ink);font-family:'Amiri','Noto Naskh Arabic',serif;font-size:1.12rem;font-weight:700}
+  border:3px solid var(--pn-acc);border-radius:14px;background:var(--pn-acc);color:var(--pn-card-ink);text-decoration:none;
+  line-height:1.9;text-align:right;overflow-wrap:anywhere;word-break:break-word;transition:transform .2s ease,background-color .2s ease}
+a.pn-link:hover{background:var(--pn-hover-bg);color:var(--pn-hover-ink);transform:translateY(-2px)}
+a.pn-link:focus-visible{outline:4px solid #FFFFFF;outline-offset:4px;background:var(--pn-hover-bg);color:var(--pn-hover-ink)}
+.pn-pending{background:transparent;color:var(--pn-text);border-style:dashed}
+.pn-label,.pn-name{color:inherit;display:block}
+.pn-label{font-family:'Cairo','Noto Naskh Arabic',sans-serif;font-size:.98rem;font-weight:900}
+.pn-name{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:1.14rem;font-weight:700}
 @media(max-width:640px){.pn-nav{padding:16px;margin:22px auto}.pn-grid{grid-template-columns:1fr;gap:10px}.pn-link{min-height:88px;padding:14px}}
 @media print{.pn-nav{break-inside:avoid;box-shadow:none}}
 </style>
@@ -560,7 +564,7 @@ a.pn-link:focus-visible{outline:3px solid var(--pn-head);outline-offset:4px}
 <h2 class="pn-title">التنقل بين المقالات</h2>
 <div class="pn-grid">
 <a class="pn-link pn-prev" href="article517.html" rel="prev"><span class="pn-label">المقال السابق</span><span class="pn-name">يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِي النَّارِ… حين يكتشف الأتباع أن طاعة الطواغيت كانت طريقهم إلى الهلاك!</span></a>
-<div aria-label="المقال التالي — سيضاف لاحقًا" class="pn-link pn-next pn-pending"><span class="pn-label">المقال التالي</span><span class="pn-name">سيُضاف لاحقًا</span></div>
+<a class="pn-link pn-next" href="article519.html" rel="next"><span class="pn-label">المقال التالي</span><span class="pn-name">﴿رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا﴾… حين يكون الله وليَّك، فلا خوفٌ من المستقبل ولا حزنٌ على ما فات</span></a>
 </div>
 </nav>
 
