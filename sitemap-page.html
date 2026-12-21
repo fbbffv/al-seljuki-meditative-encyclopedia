@@ -22,37 +22,37 @@ gtag('config', 'G-1Y000RD20N');
 <link href="https://fonts.googleapis.com/css2?family=Amiri+Display&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F7F3EA;--surface:#FFFDF8;--surface-2:#F4ECDD;--ink:#0A1522;--muted:#29384A;
-  --navy:#071727;--navy-2:#0B2E4D;--gold:#5A3D00;--gold-2:#D4AF37;--gold-soft:#FFF1A8;
-  --burgundy:#6A2039;--emerald:#145A49;--line:#8B6A1E;--shadow:0 18px 48px rgba(7,23,39,.10);
+  --bg:#FFF6E2;--surface:#FFFDF8;--surface-2:#FFEFD2;--ink:#00142C;--muted:#003473;
+  --navy:#00172E;--navy-2:#002F58;--gold:#5A3D00;--gold-2:#FFC60C;--gold-soft:#FFF1A8;
+  --burgundy:#8A002F;--emerald:#006E53;--line:#A97600;--shadow:0 18px 48px rgba(0,23,46,.10);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
 body{
   min-height:100vh;overflow-x:hidden;
   background:
-    radial-gradient(circle at 10% -5%,rgba(212,175,55,.13),transparent 28rem),
-    radial-gradient(circle at 92% 12%,rgba(11,46,77,.10),transparent 30rem),
-    linear-gradient(180deg,#FAF7F0,#F4EEE3 48%,#F8F5EF);
+    radial-gradient(circle at 10% -5%,rgba(255,198,12,.13),transparent 28rem),
+    radial-gradient(circle at 92% 12%,rgba(0,47,88,.10),transparent 30rem),
+    linear-gradient(180deg,#FFF9EB,#FFF1D8 48%,#FFF7E8);
   color:var(--ink);font-family:'Cairo',sans-serif;font-weight:600;line-height:1.9;
 }
 body.dark{
-  --bg:#050B13;--surface:#0B1624;--surface-2:#11253A;--ink:#FFFFFF;--muted:#D8E3EE;
-  --navy:#020711;--navy-2:#0A2745;--gold:#FFD45A;--gold-2:#D4AF37;--gold-soft:#FFF4B0;
-  --burgundy:#E6A0B3;--emerald:#77D8B9;--line:#D4AF37;
+  --bg:#000A18;--surface:#00152F;--surface-2:#00254B;--ink:#FFFFFF;--muted:#C7E3FF;
+  --navy:#000613;--navy-2:#00274F;--gold:#FFD45A;--gold-2:#FFC60C;--gold-soft:#FFF4B0;
+  --burgundy:#FF87A8;--emerald:#50FFC7;--line:#FFC60C;
   background:
     radial-gradient(circle at 10% -5%,rgba(255,212,90,.09),transparent 28rem),
     radial-gradient(circle at 92% 12%,rgba(57,169,255,.08),transparent 30rem),
-    linear-gradient(180deg,#040911,#07111F 52%,#050B13);
+    linear-gradient(180deg,#000815,#001026 52%,#000A18);
   color-scheme:dark;
 }
 body.sepia{
-  --bg:#F3E8CF;--surface:#FFF8E8;--surface-2:#E9D8B7;--ink:#17100B;--muted:#3C3025;
-  --navy:#3A1020;--navy-2:#5B1B31;--gold:#5A2B00;--gold-2:#B87900;--gold-soft:#FFF0A8;
-  --burgundy:#71324A;--emerald:#315D4D;--line:#8A6200;
+  --bg:#FFEDC3;--surface:#FFF8E8;--surface-2:#FFDFA1;--ink:#220E00;--muted:#612E00;
+  --navy:#4A001C;--navy-2:#760029;--gold:#5A2B00;--gold-2:#DD9100;--gold-soft:#FFF0A8;
+  --burgundy:#A3003E;--emerald:#008E5A;--line:#8A6200;
   background:
     radial-gradient(circle at 8% 0%,rgba(138,98,0,.12),transparent 28rem),
-    linear-gradient(180deg,#F7EEDB,#F1E3C6);
+    linear-gradient(180deg,#FFF1D3,#FFE8B8);
   color-scheme:light;
 }
 a,button{font:inherit}
@@ -60,7 +60,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #005FCC;outline-offset:3p
 body.dark a:focus-visible,body.dark button:focus-visible{outline-color:#FFD45A}
 .skip-link{
   position:fixed;top:10px;right:10px;z-index:9999;transform:translateY(-180%);
-  background:#071727;color:#fff;border:2px solid #FFD45A;border-radius:10px;padding:10px 16px;
+  background:#00172E;color:#fff;border:2px solid #FFD45A;border-radius:10px;padding:10px 16px;
   text-decoration:none;font-weight:900;
 }
 .skip-link:focus{transform:translateY(0)}
@@ -90,16 +90,16 @@ body.dark a:focus-visible,body.dark button:focus-visible{outline-color:#FFD45A}
   background:rgba(255,255,255,.06);color:var(--gold-soft);cursor:pointer;font-size:1rem;
   display:flex;align-items:center;justify-content:center;
 }
-.mode-btn:hover,.mode-btn.on{background:var(--gold-2);color:#07111F}
+.mode-btn:hover,.mode-btn.on{background:var(--gold-2);color:#001026}
 .hero{
   position:relative;overflow:hidden;isolation:isolate;
   background:
     linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),
     linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px),
     radial-gradient(circle at 16% 18%,rgba(255,212,90,.16),transparent 26rem),
-    radial-gradient(circle at 84% 82%,rgba(77,165,224,.12),transparent 24rem),
-    linear-gradient(135deg,#04111F,#0A2B52 55%,#061625);
-  background-size:38px 38px,38px 38px,auto,auto,auto;color:#fff;border-bottom:1px solid rgba(212,175,55,.6);
+    radial-gradient(circle at 84% 82%,rgba(46,171,255,.12),transparent 24rem),
+    linear-gradient(135deg,#001123,#002A5C 55%,#00162B);
+  background-size:38px 38px,38px 38px,auto,auto,auto;color:#fff;border-bottom:1px solid rgba(255,198,12,.6);
 }
 .hero::before,.hero::after{
   content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,212,90,.18);
@@ -113,7 +113,7 @@ body.dark a:focus-visible,body.dark button:focus-visible{outline-color:#FFD45A}
 .hero h1 span{color:#FFD45A}
 .hero p{max-width:820px;margin:14px auto 0;color:#fff;font-size:clamp(.96rem,1.2vw,1.12rem);font-weight:700;line-height:1.95}
 .hero-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:20px}
-.hero-meta span{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border:1px solid #D4AF37;border-radius:999px;background:#10283C;color:#FFF4B0;font-size:.72rem;font-weight:900}
+.hero-meta span{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border:1px solid #FFC60C;border-radius:999px;background:#00294C;color:#FFF4B0;font-size:.72rem;font-weight:900}
 
 .sm-wrap{width:min(1160px,calc(100% - 28px));margin:0 auto;padding:42px 0 74px}
 .sm-toolbar{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;margin-bottom:20px}
@@ -138,10 +138,10 @@ body.dark a:focus-visible,body.dark button:focus-visible{outline-color:#FFD45A}
   font-size:.76rem;font-weight:800;line-height:1.6;
 }
 .sm-search-mark{
-  background:#FFE37A;color:#07111F;border-radius:4px;padding:0 .08em;font-weight:900;
+  background:#FFE37A;color:#001026;border-radius:4px;padding:0 .08em;font-weight:900;
 }
-body.dark .sm-search-mark{background:#FFD45A;color:#07111F}
-body.sepia .sm-search-mark{background:#F0C95C;color:#17100B}
+body.dark .sm-search-mark{background:#FFD45A;color:#001026}
+body.sepia .sm-search-mark{background:#FFD04D;color:#220E00}
 .sm-tools{display:flex;gap:8px;flex-wrap:wrap}
 .sm-tool{
   min-height:44px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--line);
@@ -149,33 +149,36 @@ body.sepia .sm-search-mark{background:#F0C95C;color:#17100B}
 }
 .sm-tool:hover{filter:brightness(1.12)}
 .sm-stats{
-  text-align:center;background:radial-gradient(circle at 90% 10%,rgba(212,175,55,.08),transparent 12rem),var(--surface);
+  text-align:center;background:radial-gradient(circle at 90% 10%,rgba(255,198,12,.08),transparent 12rem),var(--surface);
   border:1.5px solid var(--line);border-radius:20px;padding:20px;margin-bottom:24px;color:var(--ink);
   font-family:'Amiri Display',serif;font-size:1.03rem;font-weight:800;box-shadow:var(--shadow);
 }
 .sm-branch{
   --bc:#5A3D00;background:var(--surface);border:1.5px solid color-mix(in srgb,var(--bc) 68%,#0000);
-  border-radius:22px;margin-bottom:18px;overflow:hidden;box-shadow:0 14px 38px rgba(7,23,39,.08);
+  border-radius:22px;margin-bottom:18px;overflow:hidden;box-shadow:0 14px 38px rgba(0,23,46,.08);
 }
 .sm-branch-h{
   width:100%;border:0;text-align:right;cursor:pointer;
-  background:linear-gradient(135deg,color-mix(in srgb,var(--bc) 84%,#071727 16%),var(--bc));
+  background:linear-gradient(135deg,color-mix(in srgb,var(--bc) 84%,#00172E 16%),var(--bc));
   color:#fff;padding:18px 20px;font-family:'Amiri Display',serif;font-size:clamp(1.08rem,1.8vw,1.32rem);
   font-weight:900;display:flex;align-items:center;gap:10px;
 }
 .sm-branch-h:hover{filter:brightness(1.08)}
 .sm-arrow{transition:transform .25s;font-size:.9rem;flex:0 0 auto}
-.sm-branch.open .sm-arrow{transform:rotate(180deg)}
-.sm-count{margin-right:auto;font-size:.72rem;background:#071727;color:#FFF4B0;padding:4px 10px;border-radius:999px;font-weight:900;border:1px solid rgba(255,244,176,.55)}
+.sm-branch.open>.sm-branch-h>.sm-arrow,.sm-group.open>.sm-group-name>.sm-arrow{transform:rotate(180deg)}
+.sm-count{margin-right:auto;font-size:.72rem;background:#00172E;color:#FFF4B0;padding:4px 10px;border-radius:999px;font-weight:900;border:1px solid rgba(255,244,176,.55)}
 .sm-branch-body{display:none;padding:22px}
 .sm-branch.open .sm-branch-body{display:block}
 .sm-group{margin-bottom:18px;padding:14px 16px;border-radius:16px;background:var(--surface-2);border:1px solid color-mix(in srgb,var(--bc) 38%,#0000)}
 .sm-group:last-child{margin-bottom:0}
 .sm-group-name{
   font-family:'Amiri Display',serif;font-weight:900;color:var(--gold);font-size:1.02rem;
-  margin-bottom:9px;padding:0 0 8px;border-bottom:2px solid color-mix(in srgb,var(--line) 72%,transparent);text-align:center;
+  display:flex;align-items:center;gap:10px;width:100%;margin:0;padding:2px 0;background:none;border:0;border-bottom:2px solid transparent;text-align:right;cursor:pointer;
 }
-.sm-links{list-style:none;padding:0}
+.sm-group.open>.sm-group-name{margin-bottom:9px;padding-bottom:8px;border-bottom-color:color-mix(in srgb,var(--line) 72%,transparent)}
+.sm-group-name:hover{text-decoration:underline}
+.sm-group-name .sm-verse{margin:0 auto 0 0;flex:0 0 auto}
+.sm-links{list-style:none;padding:0;display:none}.sm-group.open>.sm-links{display:block}
 .sm-links li{border-bottom:1px dashed color-mix(in srgb,var(--line) 58%,transparent)}
 .sm-links li:last-child{border-bottom:0}
 .sm-links a{
@@ -222,13 +225,13 @@ footer p{font-size:.8rem;color:#fff}
  display:inline-flex;align-items:center;justify-content:center;vertical-align:baseline;
  white-space:nowrap;direction:rtl;unicode-bidi:isolate;
  margin-inline:0 9px;padding:2px 12px;min-height:29px;
- border:2px solid #795019;border-radius:999px;
- background:#FFF0C9;color:#342008;
+ border:2px solid #925400;border-radius:999px;
+ background:#FFF0C9;color:#3C2100;
  font-family:'Cairo',sans-serif;font-size:.85em;font-weight:900;line-height:1.7;
  box-shadow:inset 0 1px 0 rgba(255,255,255,.7);
 }
-body.sepia .sm-ayah-pill{background:#FCE5B4;color:#32200C;border-color:#795019}
-body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;box-shadow:none}
+body.sepia .sm-ayah-pill{background:#FFE6B1;color:#3E2100;border-color:#925400}
+body.dark .sm-ayah-pill{background:#003A74;color:#FFFFFF;border-color:#FFC449;box-shadow:none}
 @media (max-width:600px){.sm-ayah-pill{padding:2px 9px;margin-inline-end:6px;min-height:28px}}
 @media (forced-colors:active){.sm-ayah-pill{border:2px solid CanvasText;color:CanvasText;background:Canvas}}
 </style>
@@ -276,48 +279,54 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
     </div>
     
 <div class="sm-stats">◈ إجمالي المحتوى: خريطة شاملة لمقالات الموسوعة وأسئلتها وأجوبتها، مرتبة حسب الأفرع والسور والأبواب والأقسام</div>
-<div class="sm-branch" style="--bc:#8a6a12">
-<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ١. فرعُ التفسير والتدبر القرآني <span class="sm-count">٢٩٩ مقالاً</span></button>
+<div class="sm-branch" style="--bc:#6F5100">
+<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ١. فرعُ التفسير والتدبر القرآني <span class="sm-count">٣١٠ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">٢- سورة البقرة</div><ul class="sm-links"><li><a href="article57.html">١. <span class="sm-ayah-pill">آية ١٦</span> تجارة الروح</a></li>
-<li><a href="articles/article419.html">٢. <span class="sm-ayah-pill">آيات ٣٤، ١٦٨</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
-<li><a href="article234.html">٣. <span class="sm-ayah-pill">آية ٥٠</span> ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li>
-<li><a href="article234.html">٤. <span class="sm-ayah-pill">آية ٥٤</span> ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li>
-<li><a href="articles/article417.html">٥. <span class="sm-ayah-pill">آية ٥٤</span> السَّامِرِيُّ... أَشَخْصِيَّةٌ انْتَهَى دَوْرُهَا أَمْ أَنَّ لَهَا مَوْعِدًا وَدَوْرًا قَادِمًا؟</a></li>
-<li><a href="articles/article413.html">٦. <span class="sm-ayah-pill">آية ٥٥</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
-<li><a href="articles/article445.html">٧. <span class="sm-ayah-pill">آيات ٦٧-٧١</span> العجل بين عقيدة الفراعنة وفتنة بني إسرائيل... قراءة في سر اختيار السامري للعجل ودلالة ذبح البقرة</a></li>
-<li><a href="article133.html">٨. <span class="sm-ayah-pill">آية ٩١</span> حين يحاكم الهوى الوحي... فيغلق القلب أبواب السماء</a></li>
-<li><a href="article211.html">٩. <span class="sm-ayah-pill">آية ١٥٩-١٦٠</span> حين يُكتم النور: أمانة العلم بين لعن الكتمان وفتنة علماء السلطان</a></li>
-<li><a href="article132.html">١٠. <span class="sm-ayah-pill">آية ١٦٧</span> حين تتحول الأعمال إلى حسرات... المشهد الذي يهز القلوب قبل فوات الأوان</a></li>
-<li><a href="article91.html">١١. <span class="sm-ayah-pill">آية ١٦٨</span> بين اللقمة والخطوة</a></li>
-<li><a href="article8-ma-asbarahum.html">١٢. <span class="sm-ayah-pill">آية ١٧٥</span> فما أصبرهم على النار</a></li>
-<li><a href="articles/article295.html">١٣. <span class="sm-ayah-pill">آية ١٧٥</span> فما أصبرهم على النار؟</a></li>
-<li><a href="article181.html">١٤. <span class="sm-ayah-pill">آية ٢٠٧</span> التجارة التي لا تبور… حين تبيع نفسك لله فتملك كل شيء</a></li>
-<li><a href="article77.html">١٥. <span class="sm-ayah-pill">آية ٢١٠</span> حين ينشق الغمام</a></li>
-<li><a href="article11-sarab-aldunya.html">١٦. <span class="sm-ayah-pill">آية ٢١٢</span> بين سراب الدنيا وعلو الآخرة</a></li>
-<li><a href="articles/article425.html">١٧. <span class="sm-ayah-pill">آية ٢١٦</span> حين لا تفهم حكمة القدر... تذكّر أن الله يعلم وأنت لا تعلم</a></li>
-<li><a href="articles/article511.html">١٨. <span class="sm-ayah-pill">آيات ٢٤٦-٢٥١</span> طالوت وجالوت وداوود… من ضياع التابوت إلى عودة الملك والنبوة: قراءة قرآنية وروايات من مصادر أهل الكتاب</a></li>
-<li><a href="articles/article505.html">١٩. <span class="sm-ayah-pill">آية ٢٤٧</span> طالوت سُمّي في القرآن باسمه… فهل يُترك أعظم أركان الدين بلا بيان؟</a></li>
-<li><a href="articles/article448.html">٢٠. <span class="sm-ayah-pill">آية ٢٥٦</span> لا إيمان لمن لم يكفر بالطاغوت</a></li>
-<li><a href="articles/article444.html">٢١. <span class="sm-ayah-pill">آية ٢٥٧</span> من الظلمات إلى النور... ومن النور إلى الظلمات</a></li>
-<li><a href="articles/article443.html">٢٢. <span class="sm-ayah-pill">آية ٢٦٠</span> من علم اليقين إلى عين اليقين</a></li>
-<li><a href="article32-yaiduka-alshaytan.html">٢٣. <span class="sm-ayah-pill">آية ٢٦٨</span> حين يعدك الشيطان بالفقر</a></li>
-<li><a href="article230.html">٢٤. <span class="sm-ayah-pill">آية ٢٨٥-٢٨٦</span> حين يضع الوحي عن كتفيك ثقل الطريق</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣- سورة آل عمران</div><ul class="sm-links"><li><a href="articles/article282.html">١. <span class="sm-ayah-pill">آية ١٤-١٥</span> 🌿✨ زِينَةُ الشَّهَوَاتِ بَيْنَ فِتْنَةِ الدُّنْيَا وَحُسْنِ الْمَآبِ ✨🌿</a></li><li><a href="article28-kayfa-jamaanahum.html">٢. <span class="sm-ayah-pill">آية ٢٥</span> كيف إذا جمعناهم؟!</a></li><li><a href="article-alsuljuqi.html">٣. <span class="sm-ayah-pill">آية ٢٦</span> على أبواب العروش المهدمة</a></li><li><a href="article89.html">٤. <span class="sm-ayah-pill">آية ٢٦</span> حين يعود الملك إلى مالكه</a></li><li><a href="articles/article414.html">٥. <span class="sm-ayah-pill">آية ٣٠</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li><li><a href="articles/article435.html">٦. <span class="sm-ayah-pill">آيتان ٣٧-٣٨</span> قصة زكريا ومريم عليهما السلام: هل في قوله تعالى ﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُ﴾ دليل على استحباب الدعاء عند قبور الصالحين؟</a></li><li><a href="articles/article253.html">٧. <span class="sm-ayah-pill">آيات ٥٥-٥٧</span> عِيسَىٰ بَيْنَ الرَّفْعِ وَالتَّطْهِيرِ وَغَلَبَةِ أَهْلِ الْحَقِّ</a></li>
+<div class="sm-group"><button aria-controls="smg-1" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢- سورة البقرة</span><span class="sm-verse">٢٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-1"><li><a href="article57.html">١. <span class="sm-ayah-pill">آية ١٦</span> تجارة الروح</a></li>
+<li><a href="articles/article531.html">٢. <span class="sm-ayah-pill">آية ٣٠</span> آدم والخلافة في الأرض: من تسبيح المخلوقات إلى عبادة الاختيار</a></li>
+<li><a href="articles/article419.html">٣. <span class="sm-ayah-pill">آيات ٣٤، ١٦٨</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
+<li><a href="article234.html">٤. <span class="sm-ayah-pill">آية ٥٠</span> ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li>
+<li><a href="article234.html">٥. <span class="sm-ayah-pill">آية ٥٤</span> ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li>
+<li><a href="articles/article417.html">٦. <span class="sm-ayah-pill">آية ٥٤</span> السَّامِرِيُّ... أَشَخْصِيَّةٌ انْتَهَى دَوْرُهَا أَمْ أَنَّ لَهَا مَوْعِدًا وَدَوْرًا قَادِمًا؟</a></li>
+<li><a href="articles/article413.html">٧. <span class="sm-ayah-pill">آية ٥٥</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
+<li><a href="articles/article445.html">٨. <span class="sm-ayah-pill">آيات ٦٧-٧١</span> العجل بين عقيدة الفراعنة وفتنة بني إسرائيل... قراءة في سر اختيار السامري للعجل ودلالة ذبح البقرة</a></li>
+<li><a href="article133.html">٩. <span class="sm-ayah-pill">آية ٩١</span> حين يحاكم الهوى الوحي... فيغلق القلب أبواب السماء</a></li>
+<li><a href="article211.html">١٠. <span class="sm-ayah-pill">آية ١٥٩-١٦٠</span> حين يُكتم النور: أمانة العلم بين لعن الكتمان وفتنة علماء السلطان</a></li>
+<li><a href="article132.html">١١. <span class="sm-ayah-pill">آية ١٦٧</span> حين تتحول الأعمال إلى حسرات... المشهد الذي يهز القلوب قبل فوات الأوان</a></li>
+<li><a href="article91.html">١٢. <span class="sm-ayah-pill">آية ١٦٨</span> بين اللقمة والخطوة</a></li>
+<li><a href="article8-ma-asbarahum.html">١٣. <span class="sm-ayah-pill">آية ١٧٥</span> فما أصبرهم على النار</a></li>
+<li><a href="articles/article295.html">١٤. <span class="sm-ayah-pill">آية ١٧٥</span> فما أصبرهم على النار؟</a></li>
+<li><a href="article181.html">١٥. <span class="sm-ayah-pill">آية ٢٠٧</span> التجارة التي لا تبور… حين تبيع نفسك لله فتملك كل شيء</a></li>
+<li><a href="article77.html">١٦. <span class="sm-ayah-pill">آية ٢١٠</span> حين ينشق الغمام</a></li>
+<li><a href="article11-sarab-aldunya.html">١٧. <span class="sm-ayah-pill">آية ٢١٢</span> بين سراب الدنيا وعلو الآخرة</a></li>
+<li><a href="articles/article425.html">١٨. <span class="sm-ayah-pill">آية ٢١٦</span> حين لا تفهم حكمة القدر... تذكّر أن الله يعلم وأنت لا تعلم</a></li>
+<li><a href="articles/article511.html">١٩. <span class="sm-ayah-pill">آيات ٢٤٦-٢٥١</span> طالوت وجالوت وداوود… من ضياع التابوت إلى عودة الملك والنبوة: قراءة قرآنية وروايات من مصادر أهل الكتاب</a></li>
+<li><a href="articles/article505.html">٢٠. <span class="sm-ayah-pill">آية ٢٤٧</span> طالوت سُمّي في القرآن باسمه… فهل يُترك أعظم أركان الدين بلا بيان؟</a></li>
+<li><a href="articles/article448.html">٢١. <span class="sm-ayah-pill">آية ٢٥٦</span> لا إيمان لمن لم يكفر بالطاغوت</a></li>
+<li><a href="articles/article444.html">٢٢. <span class="sm-ayah-pill">آية ٢٥٧</span> من الظلمات إلى النور... ومن النور إلى الظلمات</a></li>
+<li><a href="articles/article443.html">٢٣. <span class="sm-ayah-pill">آية ٢٦٠</span> من علم اليقين إلى عين اليقين</a></li>
+<li><a href="article32-yaiduka-alshaytan.html">٢٤. <span class="sm-ayah-pill">آية ٢٦٨</span> حين يعدك الشيطان بالفقر</a></li>
+<li><a href="article230.html">٢٥. <span class="sm-ayah-pill">آية ٢٨٥-٢٨٦</span> حين يضع الوحي عن كتفيك ثقل الطريق</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-2" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣- سورة آل عمران</span><span class="sm-verse">١٩ مقالاً</span></button>
+<ul class="sm-links" id="smg-2"><li><a href="articles/article282.html">١. <span class="sm-ayah-pill">آية ١٤-١٥</span> 🌿✨ زِينَةُ الشَّهَوَاتِ بَيْنَ فِتْنَةِ الدُّنْيَا وَحُسْنِ الْمَآبِ ✨🌿</a></li><li><a href="article28-kayfa-jamaanahum.html">٢. <span class="sm-ayah-pill">آية ٢٥</span> كيف إذا جمعناهم؟!</a></li><li><a href="article-alsuljuqi.html">٣. <span class="sm-ayah-pill">آية ٢٦</span> على أبواب العروش المهدمة</a></li><li><a href="article89.html">٤. <span class="sm-ayah-pill">آية ٢٦</span> حين يعود الملك إلى مالكه</a></li><li><a href="articles/article414.html">٥. <span class="sm-ayah-pill">آية ٣٠</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li><li><a href="articles/article435.html">٦. <span class="sm-ayah-pill">آيتان ٣٧-٣٨</span> قصة زكريا ومريم عليهما السلام: هل في قوله تعالى ﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُ﴾ دليل على استحباب الدعاء عند قبور الصالحين؟</a></li><li><a href="articles/article253.html">٧. <span class="sm-ayah-pill">آيات ٥٥-٥٧</span> عِيسَىٰ بَيْنَ الرَّفْعِ وَالتَّطْهِيرِ وَغَلَبَةِ أَهْلِ الْحَقِّ</a></li>
 <li><a href="articles/article518.html">٨. <span class="sm-ayah-pill">آية ٩٢</span> لن تنالوا البر حتى تنفقوا مما تحبون… حين يكون أغلى ما تملك هو امتحان صدق محبتك لله</a></li><li><a href="article69.html">٩. <span class="sm-ayah-pill">آية ١٤٠</span> حين يدور الزمان</a></li><li><a href="article60.html">١٠. <span class="sm-ayah-pill">آية ١٤٠</span> حين يشتدّ الظلام... لماذا تنتظر البشرية المخلّص؟</a></li><li><a href="articles/article413.html">١١. <span class="sm-ayah-pill">آية ١٤٠</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li><li><a href="articles/article252.html">١٢. <span class="sm-ayah-pill">آية ١٤٣</span> حين تسقط الأماني أمام الحقيقة: من تمنّي البلاء إلى الثبات عند اللقاء</a></li><li><a href="article21-suqut-alashkhas.html">١٣. <span class="sm-ayah-pill">آية ١٤٤</span> حين يسقط الأشخاص فلا تسقط المبادئ</a></li><li><a href="article96.html">١٤. <span class="sm-ayah-pill">آية ١٥١</span> حين تنهزم القلوب قبل الجيوش</a></li><li><a href="article152.html">١٥. <span class="sm-ayah-pill">آية ١٥٩</span> حين تصنع الرحمة الرجال</a></li><li><a href="articles/article290.html">١٦. <span class="sm-ayah-pill">آية ١٨٥</span> 🌿✨ متاعُ الحياةِ الدنيا… بين زينةٍ تُغري، وحقيقةٍ تُبصّر، وآخرةٍ تبقى</a></li>
 <li><a href="articles/article520.html">١٧. <span class="sm-ayah-pill">آية ١٨٥</span> الدنيا العجوز القاتلة… كم من عريسٍ خدعته زينتها، ثم قتلته بيدها!</a></li><li><a href="articles/article417.html">١٨. <span class="sm-ayah-pill">آية ١٨٧</span> السَّامِرِيُّ... أَشَخْصِيَّةٌ انْتَهَى دَوْرُهَا أَمْ أَنَّ لَهَا مَوْعِدًا وَدَوْرًا قَادِمًا؟</a></li><li><a href="article209.html">١٩. <span class="sm-ayah-pill">آية ١٩٣</span> مِنَ السَّمَاعِ إِلَى النَّجَاةِ: مَنَارَاتُ الهِدَايَةِ وَدُعَاءُ الأَبْرَارِ</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤- سورة النساء</div><ul class="sm-links"><li><a href="article158.html">١. <span class="sm-ayah-pill">آية ٢٧-٢٨</span> بوابة النور... بين إرادة الرحمن وأمنيات أهل الشهوات</a></li>
+<div class="sm-group"><button aria-controls="smg-3" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤- سورة النساء</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-3"><li><a href="article158.html">١. <span class="sm-ayah-pill">آية ٢٧-٢٨</span> بوابة النور... بين إرادة الرحمن وأمنيات أهل الشهوات</a></li>
 <li><a href="article3-zagm-iman.html">٢. <span class="sm-ayah-pill">آية ٦٠</span> حين يصبح الزعم إيماناً</a></li>
 <li><a href="article203.html">٣. <span class="sm-ayah-pill">آية ١٠٢</span> حين تأمر السماء باليقظة: السلاح بين أيدي المؤمنين وسنّة القوة</a></li><li><a href="articles/article478.html">٤. <span class="sm-ayah-pill">آية ١٠٨</span> يا نفسُ… لا تجعلي ستر الله عليكِ جسرًا إلى الجرأة</a></li>
 
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٥- سورة المائدة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-4" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥- سورة المائدة</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-4">
 <li><a href="article213.html">١. <span class="sm-ayah-pill">آية ١٩</span> حين تقوم الحجة وتسقط دعوى الجهل</a></li>
 <li><a href="article-hawa-sharia.html">٢. <span class="sm-ayah-pill">آية ٤٤-٥٠</span> حين يتحول الهوى إلى شريعة</a></li>
 <li><a href="article208.html">٣. <span class="sm-ayah-pill">آية ٧٣-٧٥</span> حِينَ يَسْقُطُ الْوَهْمُ وَيَبْقَى الْوَاحِدُ الأَحَدُ</a></li>
 <li><a href="articles/article254.html">٤. <span class="sm-ayah-pill">آيات ١١١-١١٧</span> الحَوَارِيُّونَ وَ«العُذْرُ بِالْجَهْلِ»... أَيُّ جَهْلٍ تَقْصِدُونَ؟</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٦- سورة الأنعام</div><ul class="sm-links"><li><a href="articles/article351.html">١. <span class="sm-ayah-pill">آية ١</span> بين خلق السماوات والأرض وجعل الظلمات والنور… ثم الذين كفروا بربهم يعدلون</a></li>
+<div class="sm-group"><button aria-controls="smg-5" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦- سورة الأنعام</span><span class="sm-verse">١١ مقالاً</span></button>
+<ul class="sm-links" id="smg-5"><li><a href="articles/article351.html">١. <span class="sm-ayah-pill">آية ١</span> بين خلق السماوات والأرض وجعل الظلمات والنور… ثم الذين كفروا بربهم يعدلون</a></li>
 <li><a href="article233.html">٢. <span class="sm-ayah-pill">آية ١٥</span> الخوف العاصم: حين يوقظك «اليوم العظيم» قبل أن تزلَّ القدم</a></li>
 <li><a href="article90.html">٣. <span class="sm-ayah-pill">آية ٣١</span> حين يصرخ الندم ولا يبقى إلا الحمل الثقيل</a></li>
 <li><a href="articles/article309.html">٤. <span class="sm-ayah-pill">آية ٥٤</span> كَتَبَ رَبُّكُمْ عَلَى نَفْسِهِ الرَّحْمَةَ</a></li>
@@ -328,12 +337,14 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="article232.html">٩. <span class="sm-ayah-pill">آية ١٢٥</span> حين يُفتح الصدر للنور: رحلة القلب من الاختناق إلى الهداية</a></li>
 <li><a href="article189.html">١٠. <span class="sm-ayah-pill">آية ١٥٣</span> صِرَاطِي… الطريق الذي يستقيم به الإنسان وتستقيم به الحياة والآخرة</a></li>
 <li><a href="article172.html">١١. <span class="sm-ayah-pill">آية ١٥٨</span> حين تُغلق أبواب التوبة… لا ينفع الإيمان المتأخر!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٧- سورة الأعراف</div><ul class="sm-links"><li><a href="articles/article418.html">١. <span class="sm-ayah-pill">آيات ١٢، ١٦-١٧</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li><li><a href="articles/article419.html">٢. <span class="sm-ayah-pill">آيات ١٤-١٥، ١٣٠، ١٤٨، ١٥٢</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li><li><a href="articles/article292.html">٣. <span class="sm-ayah-pill">آية ١٦-١٧</span> ✦ على صراطك المستقيم... حيث يترصدنا الغواية ✦</a></li><li><a href="articles/article293.html">٤. <span class="sm-ayah-pill">آية ١٦-١٧</span> على صراطك المستقيم… حيث يترصدنا الغواية</a></li><li><a href="articles/article299.html">٥. <span class="sm-ayah-pill">آية ١٦-١٧</span> ✍️ الشيطان وعداوته للإنسان على الصراط المستقيم</a></li><li><a href="article130.html">٦. <span class="sm-ayah-pill">آية ٢٧</span> حين يُنتزع اللباس وتبدأ الهزيمة الأولى للإنسان</a></li><li><a href="articles/article471.html">٧. <span class="sm-ayah-pill">آية ٣٨</span> يوم تتبرأ الأمم من أتباعها</a></li><li><a href="article62.html">٨. <span class="sm-ayah-pill">آية ٤٤</span> حين ينقلب المشهد</a></li><li><a href="articles/article442.html">٩. <span class="sm-ayah-pill">آية ٥٤</span> الخَالِقُ هُوَ اللهُ، فَلَهُ الْمُلْكُ وَلَهُ الْحُكْمُ وَالْأَمْرُ</a></li><li><a href="articles/article413.html">١٠. <span class="sm-ayah-pill">آيات ٥٧، ٧٨</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li><li><a href="article215.html">١١. <span class="sm-ayah-pill">آية ١١٦</span> حين يخدع السحرُ العينَ ولا يغيّر الحقيقة: بين وهم الحواس وحقيقة الابتلاء</a></li><li><a href="article234.html">١٢. <span class="sm-ayah-pill">آية ١٣٨-١٤٠</span> ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li><li><a href="article35-mithaq-bala.html">١٣. <span class="sm-ayah-pill">آية ١٧٢</span> ميثاق «بلى»... حين اختارت الروح طريق الامتحان</a></li><li><a href="article18-insalakha.html">١٤. <span class="sm-ayah-pill">آية ١٧٥</span> حين يُسلخ القلب من النور</a></li><li><a href="articles/article469.html">١٥. <span class="sm-ayah-pill">آيتا ١٧٥–١٧٦</span> حين تنسلخ الروح من آيات الله</a></li>
+<div class="sm-group"><button aria-controls="smg-6" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧- سورة الأعراف</span><span class="sm-verse">٢٠ مقالاً</span></button>
+<ul class="sm-links" id="smg-6"><li><a href="articles/article418.html">١. <span class="sm-ayah-pill">آيات ١٢، ١٦-١٧</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li><li><a href="articles/article419.html">٢. <span class="sm-ayah-pill">آيات ١٤-١٥، ١٣٠، ١٤٨، ١٥٢</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li><li><a href="articles/article292.html">٣. <span class="sm-ayah-pill">آية ١٦-١٧</span> ✦ على صراطك المستقيم... حيث يترصدنا الغواية ✦</a></li><li><a href="articles/article293.html">٤. <span class="sm-ayah-pill">آية ١٦-١٧</span> على صراطك المستقيم… حيث يترصدنا الغواية</a></li><li><a href="articles/article299.html">٥. <span class="sm-ayah-pill">آية ١٦-١٧</span> ✍️ الشيطان وعداوته للإنسان على الصراط المستقيم</a></li><li><a href="article130.html">٦. <span class="sm-ayah-pill">آية ٢٧</span> حين يُنتزع اللباس وتبدأ الهزيمة الأولى للإنسان</a></li><li><a href="articles/article471.html">٧. <span class="sm-ayah-pill">آية ٣٨</span> يوم تتبرأ الأمم من أتباعها</a></li><li><a href="article62.html">٨. <span class="sm-ayah-pill">آية ٤٤</span> حين ينقلب المشهد</a></li><li><a href="articles/article442.html">٩. <span class="sm-ayah-pill">آية ٥٤</span> الخَالِقُ هُوَ اللهُ، فَلَهُ الْمُلْكُ وَلَهُ الْحُكْمُ وَالْأَمْرُ</a></li><li><a href="articles/article413.html">١٠. <span class="sm-ayah-pill">آيات ٥٧، ٧٨</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li><li><a href="article215.html">١١. <span class="sm-ayah-pill">آية ١١٦</span> حين يخدع السحرُ العينَ ولا يغيّر الحقيقة: بين وهم الحواس وحقيقة الابتلاء</a></li><li><a href="article234.html">١٢. <span class="sm-ayah-pill">آية ١٣٨-١٤٠</span> ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li><li><a href="article35-mithaq-bala.html">١٣. <span class="sm-ayah-pill">آية ١٧٢</span> ميثاق «بلى»... حين اختارت الروح طريق الامتحان</a></li><li><a href="article18-insalakha.html">١٤. <span class="sm-ayah-pill">آية ١٧٥</span> حين يُسلخ القلب من النور</a></li><li><a href="articles/article469.html">١٥. <span class="sm-ayah-pill">آيتا ١٧٥–١٧٦</span> حين تنسلخ الروح من آيات الله</a></li>
 <li>
 <a href="articles/article498.html">١٦. <span class="sm-ayah-pill">آية ١٧٥</span> حين يخلع العالم رداء الحق ويرتدي عباءة السلطان!</a>
 </li>
 <li><a href="article232.html">١٧. <span class="sm-ayah-pill">آية ١٧٨</span> حين يُفتح الصدر للنور: رحلة القلب من الاختناق إلى الهداية</a></li><li><a href="article87.html">١٨. <span class="sm-ayah-pill">آية ١٧٩</span> قلوب تمشي... ولكنها ماتت قبل أن تموت</a></li><li><a href="articles/article468.html">١٩. <span class="sm-ayah-pill">آية ٢٠٠</span> إذا نزغك الشيطان فاستعذ بالله... وابدأ من جديد</a></li><li><a href="articles/article436.html">٢٠. <span class="sm-ayah-pill">آية ٢٠٤</span> 📖 أيُّ قلبٍ هذا الذي يُصغي للغناء ويُعرض عن القرآن؟</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٨- سورة الأنفال</div><ul class="sm-links"><li><a href="article144.html">١. <span class="sm-ayah-pill">آية ٧</span> وراء الشوكة... يصنع الله الرجال</a></li>
+<div class="sm-group"><button aria-controls="smg-7" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨- سورة الأنفال</span><span class="sm-verse">٧ مقالاً</span></button>
+<ul class="sm-links" id="smg-7"><li><a href="article144.html">١. <span class="sm-ayah-pill">آية ٧</span> وراء الشوكة... يصنع الله الرجال</a></li>
 <li><a href="article102.html">٢. <span class="sm-ayah-pill">آية ١٢</span> حين يهزم الرعب الجيوش</a></li>
 <li><a href="article188.html">٣. <span class="sm-ayah-pill">آية ٣٤</span> ولاية التقوى وسقوط أوهام الاستحقاق</a></li><li><a href="articles/article503.html">٤. <span class="sm-ayah-pill">آية ٣٦</span> حين يصبح المال وقوداً لمحاربة الحق... وتكون نهايته الحسرة والهزيمة!</a></li>
 <li><a href="articles/article513.html">٥. <span class="sm-ayah-pill">آية ٣٦</span> حين تتحول خزائن الأموال إلى سلاح لمحاربة الهداية</a></li>
@@ -341,44 +352,55 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article467.html">٧. <span class="sm-ayah-pill">آيات ٦٢–٦٤</span> حسبك الله، وأيّدك بالصحابة، وألّف بين قلوبهم</a></li>
 
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٩- سورة التوبة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-8" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩- سورة التوبة</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-8">
 <li><a href="article212.html">١. <span class="sm-ayah-pill">آية ٦</span> الجهل ليس جوازَ عبورٍ إلى الشرك</a></li>
 <li><a href="article214.html">٢. <span class="sm-ayah-pill">آية ٦٥-٦٦</span> حين تتكلم الكلمة بالكفر</a></li>
 <li><a href="article47.html">٣. <span class="sm-ayah-pill">آية ١٠١</span> عذاب الستر المنكشف</a></li>
 <li><a href="article79.html">٤. <span class="sm-ayah-pill">آية ١١١</span> الصفقة التي لا تخسر أبداً</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١٠- سورة يونس</div><ul class="sm-links"><li><a href="article82.html">١. <span class="sm-ayah-pill">آية ٣</span> من الطين إلى العرش</a></li>
+<div class="sm-group"><button aria-controls="smg-9" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٠- سورة يونس</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-9"><li><a href="article82.html">١. <span class="sm-ayah-pill">آية ٣</span> من الطين إلى العرش</a></li>
 <li><a href="articles/article302.html">٢. <span class="sm-ayah-pill">آية ٩٠-٩٢</span> 🩸⚖️ «آلْآنَ وَقَدْ عَصَيْتَ قَبْلُ»… حين يسقط الطاغية، ويبقى سجلُّ المظلومين</a></li>
 <li><a href="articles/article418.html">٣. <span class="sm-ayah-pill">آية ٩٠</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١١- سورة هود</div><ul class="sm-links"><li><a href="article149.html">١. <span class="sm-ayah-pill">آية ٤١-٤٤</span> حين لا يُنجي إلا الله: رحلة السفينة بين موج الابتلاء وشاطئ الرحمة</a></li>
-<li><a href="articles/article413.html">٢. <span class="sm-ayah-pill">آية ٦٧</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li><li><a href="articles/article431.html">٣. <span class="sm-ayah-pill">آية ١١٣</span> لا يحاسب الله الظالم وحده... بل يحاسب الذين ركنوا إليه وصفّقوا له وصنعوا له المجد الزائف</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٢- سورة يوسف</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-10" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١١- سورة هود</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-10"><li><a href="article149.html">١. <span class="sm-ayah-pill">آية ٤١-٤٤</span> حين لا يُنجي إلا الله: رحلة السفينة بين موج الابتلاء وشاطئ الرحمة</a></li>
+<li><a href="articles/article413.html">٢. <span class="sm-ayah-pill">آية ٦٧</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li><li><a href="articles/article528.html">٣. <span class="sm-ayah-pill">آية ٨١</span> قوم لوط... هل بدأ العذاب بطمس الأبصار؟ تأملات في التوقيت والإشعاع واتجاه النجاة</a></li>
+<li><a href="articles/article431.html">٤. <span class="sm-ayah-pill">آية ١١٣</span> لا يحاسب الله الظالم وحده... بل يحاسب الذين ركنوا إليه وصفّقوا له وصنعوا له المجد الزائف</a></li>
+<li><a href="articles/article525.html">٥. <span class="sm-ayah-pill">آية ١١٣</span> حين يصبح الحب شهادةً على مصير الإنسان</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-11" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٢- سورة يوسف</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-11">
 <li><a href="article104.html">١. <span class="sm-ayah-pill">آية ٧</span> حين يتحول البئر إلى بوابة المجد</a></li>
 <li><a href="article22-qa-aljubb.html">٢. <span class="sm-ayah-pill">آية ١٩</span> من قاع الجب... تبدأ الحكاية لا تنتهي</a></li>
 <li><a href="article127.html">٣. <span class="sm-ayah-pill">آية ١٠٦</span> حين يختبئ الشرك خلف ستار الإيمان</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١٣- سورة الرعد</div><ul class="sm-links"><li><a href="articles/article259.html">١. <span class="sm-ayah-pill">آية ١٧</span> الزَّبَدُ يعلو لحظةً… والحقُّ يمكث أبدًا</a></li>
+<div class="sm-group"><button aria-controls="smg-12" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٣- سورة الرعد</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-12"><li><a href="articles/article259.html">١. <span class="sm-ayah-pill">آية ١٧</span> الزَّبَدُ يعلو لحظةً… والحقُّ يمكث أبدًا</a></li>
 <li><a href="article121.html">٢. <span class="sm-ayah-pill">آية ٢٨-٢٩</span> حين يسكن القلب إلى ربه</a></li>
 <li><a href="articles/article420.html">٣. <span class="sm-ayah-pill">آية ٢٨</span> مناجاة في الثلث الأخير من الليل... حين تنام العيون وتستيقظ الأرواح على باب الله</a></li>
 <li><a href="article103.html">٤. <span class="sm-ayah-pill">آية ٣١</span> إذا تحركت الجبال بكلام الله</a></li>
 <li><a href="articles/article291.html">٥. <span class="sm-ayah-pill">آية ٣٥</span> 🌳🍃 ظِلَالُ الخُلُودِ… حِينَ تَذْبُلُ جِنَانُ الدُّنْيَا وَتَبْقَى جِنَانُ الآخِرَةِ 🍃🌳</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٤- سورة إبراهيم</div><ul class="sm-links"><li><a href="article150.html">١. <span class="sm-ayah-pill">آية ١٥-١٧</span> حين يسقط الجبار... ولا يبقى إلا وجه الله</a></li>
+<div class="sm-group"><button aria-controls="smg-13" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٤- سورة إبراهيم</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-13"><li><a href="article150.html">١. <span class="sm-ayah-pill">آية ١٥-١٧</span> حين يسقط الجبار... ولا يبقى إلا وجه الله</a></li>
 <li><a href="articles/article413.html">٢. <span class="sm-ayah-pill">آية ٤٢</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٥- سورة الحجر</div><ul class="sm-links"><li><a href="articles/article455.html">١. <span class="sm-ayah-pill">آيات ٢–٣</span> رُبَمَا يَوَدُّ الَّذِينَ كَفَرُوا لَوْ كَانُوا مُسْلِمِينَ</a></li>
+<div class="sm-group"><button aria-controls="smg-14" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٥- سورة الحجر</span><span class="sm-verse">٨ مقالاً</span></button>
+<ul class="sm-links" id="smg-14"><li><a href="articles/article455.html">١. <span class="sm-ayah-pill">آيات ٢–٣</span> رُبَمَا يَوَدُّ الَّذِينَ كَفَرُوا لَوْ كَانُوا مُسْلِمِينَ</a></li>
 <li><a href="articles/article413.html">٢. <span class="sm-ayah-pill">آية ٢٢</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
 <li><a href="articles/article418.html">٣. <span class="sm-ayah-pill">آيات ٣٦-٣٩</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
 <li><a href="articles/article419.html">٤. <span class="sm-ayah-pill">آيات ٣٧-٣٨</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article262.html">٥. <span class="sm-ayah-pill">آية ٣٩-٤٠</span> لَأُزَيِّنَنَّ لَهُمْ فِي الْأَرْضِ… حين يتجمّل الباطل حتى يُرى حقًّا</a></li>
 <li><a href="articles/article415.html">٦. <span class="sm-ayah-pill">آية ٤٧</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li>
 <li><a href="article78.html">٧. <span class="sm-ayah-pill">آية ٤٩-٥٠</span> بين نداء الرحمة وهيبة العذاب</a></li><li><a href="articles/article454.html">٨. <span class="sm-ayah-pill">آية ٨٧</span> السَّبْعُ الْمَثَانِي.. لَيْسَتْ مُجَرَّدَ آيَاتٍ نُكَرِّرُهَا، بَلْ مَنْهَجٌ قُرْآنِيٌّ فِي عَطْفِ الْقَلْبِ وَتَوْجِيهِ الْوِجْهَةِ</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٦- سورة النحل</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-15" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٦- سورة النحل</span><span class="sm-verse">٦ مقالاً</span></button>
+<ul class="sm-links" id="smg-15">
 <li><a href="articles/article423.html">١. <span class="sm-ayah-pill">آية ٣٢</span> لعلّ عملًا صالحًا يكون مفتاح دخولك الجنة</a></li><li><a href="articles/article340.html">٢. <span class="sm-ayah-pill">آية ٣٦</span> اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ — التوحيد الذي يحرر الإنسان من كل طغيان</a></li>
 <li><a href="article140.html">٣. <span class="sm-ayah-pill">آية ٥٣</span> حين يذوب الغرور أمام نهر النعم</a></li>
 <li><a href="article141.html">٤. <span class="sm-ayah-pill">آية ٧٨</span> أدوات الهداية ومنافذ العلم: تدبر في ثلاثية السمع والأبصار والأفئدة</a></li>
 <li><a href="articles/article510.html">٥. <span class="sm-ayah-pill">آية ١١١</span> يوم تأتي كل نفس تجادل عن نفسها… فمن الذي سيجادل عنك؟!</a></li>
 <li><a href="article201.html">٦. <span class="sm-ayah-pill">آية ١١٢</span> حين يتحوّل النعيم إلى نذير: ﴿فَأَذَاقَهَا اللَّهُ لِبَاسَ الْجُوعِ وَالْخَوْفِ﴾</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١٧- سورة الإسراء</div><ul class="sm-links"><li><a href="article114.html">١. <span class="sm-ayah-pill">آية ١</span> الذي باركنا حوله</a></li>
+<div class="sm-group"><button aria-controls="smg-16" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٧- سورة الإسراء</span><span class="sm-verse">١٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-16"><li><a href="article114.html">١. <span class="sm-ayah-pill">آية ١</span> الذي باركنا حوله</a></li>
 <li><a href="article65.html">٢. <span class="sm-ayah-pill">آية ٤-٧</span> الوعد الذي يتكرر</a></li>
 <li><a href="articles/article453-1.html">٣. <span class="sm-ayah-pill">آيات ٤–٧</span> وعدُ الأُولى ووعدُ الآخرة في سورة الإسراء — الجزء الأول</a></li>
 <li><a href="articles/article453-2.html">٤. <span class="sm-ayah-pill">آيات ٤–٨</span> الإفسادان والعلوّ الواحد — الجزء الثاني</a></li>
@@ -391,20 +413,24 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="article148.html">١١. <span class="sm-ayah-pill">آية ٥٩</span> حين يتكلم الكون... وتصمت القلوب</a></li>
 <li><a href="article41.html">١٢. <span class="sm-ayah-pill">آية ٦٤-٦٥</span> صوت يسبق السقوط... وجيش لا ينام</a></li>
 <li><a href="article93.html">١٣. <span class="sm-ayah-pill">آية ١٠٠</span> حين يضيق الإنسان وتتسع خزائن الرحمن</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٨- سورة الكهف</div><ul class="sm-links"><li>
+<div class="sm-group"><button aria-controls="smg-17" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٨- سورة الكهف</span><span class="sm-verse">٨ مقالاً</span></button>
+<ul class="sm-links" id="smg-17"><li>
 <a href="articles/article495.html">١. <span class="sm-ayah-pill">آية ١٠</span> 🕋 إلى الكهف يا إخوة ويا أخوات... حين تكون الرحمة والرشد أعظم من النجاة!</a>
 </li>
 <li><a href="articles/article237.html">٢. <span class="sm-ayah-pill">آيات ٤٧-٤٨</span> يَوْمٌ تَسِيرُ فِيهِ الْجِبَالُ وَلا يَغِيبُ فِيهِ أَحَدٌ</a></li>
 <li><a href="articles/article414.html">٣. <span class="sm-ayah-pill">آيات ٤٨-٤٩</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
-<li><a href="articles/article413.html">٤. <span class="sm-ayah-pill">آية ٥٩</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
-<li><a href="articles/article486.html">٥. <span class="sm-ayah-pill">آيات ٦٠–٨٢</span> حين أبصرتُ لطائف الخضر بعد طول العمى</a></li><li><a href="articles/article305.html">٦. <span class="sm-ayah-pill">آيات ٨٩-٩٩</span> 🏔️✨ ذو القرنين بين مشارف الأرض ومغاربها… سدٌّ من الحديد، ورحمةٌ من الرب، ووعدٌ لا يتخلّف</a></li>
-<li><a href="articles/article243.html">٧. <span class="sm-ayah-pill">آية ١٠٩</span> مداد الكون أمام كلمات الله… حين ينفد البحر ولا تنفد العظمة</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٩- سورة مريم</div><ul class="sm-links"><li><a href="article227.html">١. <span class="sm-ayah-pill">آية ٦٣-٦٤</span> تِلْكَ الْجَنَّةُ الَّتِي نُورِثُ مِنْ عِبَادِنَا مَنْ كَانَ تَقِيًّا</a></li>
+<li><a href="articles/article529.html">٤. <span class="sm-ayah-pill">آية ٥٤</span> حين يتحول العقل إلى محامٍ عن الهوى: وقفة تدبرية مع قوله تعالى ﴿وَكَانَ الْإِنسَانُ أَكْثَرَ شَيْءٍ جَدَلًا﴾</a></li>
+<li><a href="articles/article413.html">٥. <span class="sm-ayah-pill">آية ٥٩</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
+<li><a href="articles/article486.html">٦. <span class="sm-ayah-pill">آيات ٦٠–٨٢</span> حين أبصرتُ لطائف الخضر بعد طول العمى</a></li><li><a href="articles/article305.html">٧. <span class="sm-ayah-pill">آيات ٨٩-٩٩</span> 🏔️✨ ذو القرنين بين مشارف الأرض ومغاربها… سدٌّ من الحديد، ورحمةٌ من الرب، ووعدٌ لا يتخلّف</a></li>
+<li><a href="articles/article243.html">٨. <span class="sm-ayah-pill">آية ١٠٩</span> مداد الكون أمام كلمات الله… حين ينفد البحر ولا تنفد العظمة</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-18" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٩- سورة مريم</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-18"><li><a href="article227.html">١. <span class="sm-ayah-pill">آية ٦٣-٦٤</span> تِلْكَ الْجَنَّةُ الَّتِي نُورِثُ مِنْ عِبَادِنَا مَنْ كَانَ تَقِيًّا</a></li>
 <li><a href="article224.html">٢. <span class="sm-ayah-pill">آية ٧١-٧٢</span> وَإِنْ مِنْكُمْ إِلَّا وَارِدُهَا — حين يعبر المؤمن على شفير النار</a></li>
 <li><a href="article50.html">٣. <span class="sm-ayah-pill">آية ٨٤</span> حين يعُدّ الله الأنفاس فلا تستعجل سقوط الطغيان</a></li>
 <li><a href="article85.html">٤. <span class="sm-ayah-pill">آية ٩٥</span> حين ينفض الجمع</a></li>
 <li><a href="articles/article415.html">٥. <span class="sm-ayah-pill">آية ٩٥</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٠- سورة طه</div><ul class="sm-links"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آية ٤٣</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
+<div class="sm-group"><button aria-controls="smg-19" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٠- سورة طه</span><span class="sm-verse">١٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-19"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آية ٤٣</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
 <li>
 <a href="articles/article493.html">٢. <span class="sm-ayah-pill">آية ٤٧</span> لسنا نريد موت الطاغية... بل نريد ميلاد أمة لا تُنجب الطغاة!</a>
 </li>
@@ -418,7 +444,8 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="article221.html">١٠. <span class="sm-ayah-pill">آية ١٢٠</span> خُلُودٌ لَا يَبْلَىٰ… حين دخل الشيطان إلى الإنسان من باب الخلود</a></li>
 <li><a href="article139.html">١١. <span class="sm-ayah-pill">آية ١٢٤</span> حين يصبح الوطن محطة هروب لا موطن كرامة</a></li>
 <li><a href="article116.html">١٢. <span class="sm-ayah-pill">آية ١٢٥-١٢٦</span> حين يُطفأ نور القلب</a></li><li><a href="articles/article457.html">١٣. آية ١٢٠ شجرة الخلد وملك لا يبلى… حين يعرف إبليس مدخل النفس</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢١- سورة الأنبياء</div><ul class="sm-links"><li><a href="articles/article289.html">١. <span class="sm-ayah-pill">آية ٢٣</span> 🌿 لَا يُسْأَلُ عَمَّا يَفْعَلُ وَهُمْ يُسْأَلُونَ</a></li>
+<div class="sm-group"><button aria-controls="smg-20" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢١- سورة الأنبياء</span><span class="sm-verse">٩ مقالاً</span></button>
+<ul class="sm-links" id="smg-20"><li><a href="articles/article289.html">١. <span class="sm-ayah-pill">آية ٢٣</span> 🌿 لَا يُسْأَلُ عَمَّا يَفْعَلُ وَهُمْ يُسْأَلُونَ</a></li>
 <li><a href="article43.html">٢. <span class="sm-ayah-pill">آية ٦٨-٧٠</span> بين محكمة الأرض ومحكمة السماء</a></li>
 <li><a href="articles/article473.html">٣. <span class="sm-ayah-pill">آيات ٧٩–٨١</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li>
 <li><a href="article19-dhun-nun.html">٤. <span class="sm-ayah-pill">آية ٨٧</span> من أعماق الظلمات يولد فجر النجاة</a></li>
@@ -427,9 +454,11 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="article126.html">٧. <span class="sm-ayah-pill">آية ١٠٥</span> حين يكتب الله وعده فمن ذا الذي يملك أن يمحوه</a></li>
 <li><a href="article128.html">٨. <span class="sm-ayah-pill">آية ١٠٥</span> (موسّعة) حين يكتب الله وعده — دراسة موسوعية موسّعة (٥٢ قسماً)</a></li>
 <li><a href="article106.html">٩. <span class="sm-ayah-pill">آية ١٠٧</span> حين بكى النبي ﷺ لأجلنا</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٢- سورة الحج</div><ul class="sm-links"><li><a href="articles/article419.html">١. <span class="sm-ayah-pill">آية ٤٦</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
+<div class="sm-group"><button aria-controls="smg-21" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٢- سورة الحج</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-21"><li><a href="articles/article419.html">١. <span class="sm-ayah-pill">آية ٤٦</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article345.html">٢. <span class="sm-ayah-pill">آية ٧٣</span> عجزُ الذباب وجلالُ الخالق — حين تهزم حشرةٌ صغيرة غرورَ الإنسان</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٣- سورة المؤمنون</div><ul class="sm-links"><li><a href="article168.html">١. <span class="sm-ayah-pill">آية ٩٧-٩٨</span> حين يقترب الشيطان… فافتح باب الله</a></li>
+<div class="sm-group"><button aria-controls="smg-22" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٣- سورة المؤمنون</span><span class="sm-verse">٨ مقالاً</span></button>
+<ul class="sm-links" id="smg-22"><li><a href="article168.html">١. <span class="sm-ayah-pill">آية ٩٧-٩٨</span> حين يقترب الشيطان… فافتح باب الله</a></li>
 <li><a href="article157.html">٢. <span class="sm-ayah-pill">آية ٩٩-١٠٠</span> تمهّل... لقد مُنحت فرصة لا تُمنح لأحد</a></li>
 <li><a href="articles/article401.html">٣. <span class="sm-ayah-pill">آية ٩٩–١٠٠</span> فلسفة الحياة والموت</a></li>
 <li><a href="articles/article414.html">٤. <span class="sm-ayah-pill">آيات ٩٩-١٠٠، ١١٢-١١٤</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
@@ -437,27 +466,32 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article415.html">٦. <span class="sm-ayah-pill">آية ١٠١</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li>
 <li><a href="article4-yathoob-alwajh.html">٧. <span class="sm-ayah-pill">آية ١٠٤</span> حين يذوب الوجه في اللهب</a></li>
 <li><a href="article83.html">٨. <span class="sm-ayah-pill">آية ١١٥</span> من عبث التراب إلى حكمة المصير</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٤- سورة النور</div><ul class="sm-links"><li><a href="articles/article450.html">١. <span class="sm-ayah-pill">آية ٣٥</span> نور على نور</a></li>
+<div class="sm-group"><button aria-controls="smg-23" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٤- سورة النور</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-23"><li><a href="articles/article450.html">١. <span class="sm-ayah-pill">آية ٣٥</span> نور على نور</a></li>
 <li><a href="article68.html">٢. <span class="sm-ayah-pill">آية ٣٧</span> رجال يصنعهم القرآن</a></li>
 <li>
 <a href="articles/article493.html">٣. <span class="sm-ayah-pill">آية ٥٥</span> لسنا نريد موت الطاغية... بل نريد ميلاد أمة لا تُنجب الطغاة!</a>
 </li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٥- سورة الفرقان</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-24" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٥- سورة الفرقان</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-24">
 <li><a href="articles/article516.html">١. <span class="sm-ayah-pill">آية ١٢</span> جَهَنَّمُ تَرَاهُمْ مِنْ بَعِيدٍ… حين يصبح العذاب صوتاً يسبق النار!</a></li>
 <li><a href="article38.html">٢. <span class="sm-ayah-pill">آية ٢٣</span> بين هباء الرماد وخلود الأثر</a></li>
 <li><a href="article12-zilal-alrahma.html">٣. <span class="sm-ayah-pill">آية ٤٥</span> ظلال الرحمة بين حركة الكون وسكون الفناء</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٦- سورة الشعراء</div><ul class="sm-links"><li><a href="article125.html">١. <span class="sm-ayah-pill">آية ٨٠</span> حين يهمس الألم ويأتي الجواب من السماء</a></li>
+<div class="sm-group"><button aria-controls="smg-25" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٦- سورة الشعراء</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-25"><li><a href="article125.html">١. <span class="sm-ayah-pill">آية ٨٠</span> حين يهمس الألم ويأتي الجواب من السماء</a></li>
 <li><a href="article86.html">٢. <span class="sm-ayah-pill">آية ٨٨-٨٩</span> القلب السليم... جواز العبور إلى الله</a></li>
 <li><a href="articles/article414.html">٣. <span class="sm-ayah-pill">آيات ٨٨-٨٩</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
 <li><a href="article46.html">٤. <span class="sm-ayah-pill">آية ١٩٢-١٩٥</span> نفحات التنزيل... حين يخاطب الوحي القلب قبل السمع</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٧- سورة النمل</div><ul class="sm-links"><li><a href="articles/article473.html">١. <span class="sm-ayah-pill">آيات ١٥–٤٠</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article475.html">٢. <span class="sm-ayah-pill">آيات ١٦–١٧</span> مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article499.html">٣. <span class="sm-ayah-pill">آيات ١٥–٤٤</span> داود وسليمان... ملكان تجاوزت رسالتهما حدود بني إسرائيل!</a></li><li><a href="article162.html">٤. <span class="sm-ayah-pill">آية ٤٤</span> الصرح الذي كشف وهم الشمس</a></li>
+<div class="sm-group"><button aria-controls="smg-26" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٧- سورة النمل</span><span class="sm-verse">٩ مقالاً</span></button>
+<ul class="sm-links" id="smg-26"><li><a href="articles/article473.html">١. <span class="sm-ayah-pill">آيات ١٥–٤٠</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article475.html">٢. <span class="sm-ayah-pill">آيات ١٦–١٧</span> مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article499.html">٣. <span class="sm-ayah-pill">آيات ١٥–٤٤</span> داود وسليمان... ملكان تجاوزت رسالتهما حدود بني إسرائيل!</a></li><li><a href="article162.html">٤. <span class="sm-ayah-pill">آية ٤٤</span> الصرح الذي كشف وهم الشمس</a></li>
 <li><a href="articles/article416.html">٥. <span class="sm-ayah-pill">آية ٤٤</span> الصَّرْحُ الزُّجَاجِيُّ في مملكة سبأ: هل كان مرصداً فلكياً كشف لملكة سبأ حقيقة الشمس والكواكب؟</a></li>
 <li><a href="article99.html">٦. <span class="sm-ayah-pill">آية ٦١</span> بين البحرين حاجز</a></li>
 <li><a href="article185.html">٧. <span class="sm-ayah-pill">آية ٦١</span> حين تكون الأرض قرارًا… يكون القلب بحاجة إلى قرار</a></li>
 <li><a href="article94.html">٨. <span class="sm-ayah-pill">آية ٦٢</span> باب السماء حين تغلق أبواب الأرض</a></li>
-<li><a href="articles/article288.html">٩. <span class="sm-ayah-pill">آية ٧٢</span> ⚡ العذاب الذي يركض خلف الغافلين</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٢٨- سورة القصص</div><ul class="sm-links"><li>
+<li><a href="articles/article288.html">٩. <span class="sm-ayah-pill">آية ٧٢</span> ⚡ العذاب الذي يركض خلف الغافلين</a></li></ul></div><div class="sm-group"><button aria-controls="smg-27" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٨- سورة القصص</span><span class="sm-verse">٦ مقالاً</span></button>
+<ul class="sm-links" id="smg-27"><li>
 <a href="articles/article493.html">١. <span class="sm-ayah-pill">آية ٤</span> لسنا نريد موت الطاغية... بل نريد ميلاد أمة لا تُنجب الطغاة!</a>
 </li>
 <li><a href="articles/article418.html">٢. <span class="sm-ayah-pill">آيات ٦، ٣٨، ٧٦، ٧٨، ٨١</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
@@ -468,52 +502,63 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <a href="articles/article494.html">٦. <span class="sm-ayah-pill">آيات ٧٦–٨٢</span> قارون وفرعون وهامان... أركان دولة الطغيان الثلاثة: العقيدة والسلطة والمال!</a>
 </li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٢٩- سورة العنكبوت</div><ul class="sm-links"><li><a href="articles/article418.html">١. <span class="sm-ayah-pill">آيات ٣٩-٤٠</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
+<div class="sm-group"><button aria-controls="smg-28" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢٩- سورة العنكبوت</span><span class="sm-verse">٦ مقالاً</span></button>
+<ul class="sm-links" id="smg-28"><li><a href="articles/article418.html">١. <span class="sm-ayah-pill">آيات ٣٩-٤٠</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
 <li><a href="articles/article419.html">٢. <span class="sm-ayah-pill">آيات ٣٩-٤٠</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article413.html">٣. <span class="sm-ayah-pill">آية ٤٠</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
 <li><a href="articles/article260.html">٤. <span class="sm-ayah-pill">آية ٦٢</span> اللهُ يَبْسُطُ وَيَقْدِرُ: حين تتجلّى حكمةُ الرزق بين البسط والقبض</a></li>
 <li><a href="article67.html">٥. <span class="sm-ayah-pill">آية ٦٤</span> الدنيا... مسرح ينطفئ ضوؤه</a></li>
 <li><a href="article147.html">٦. <span class="sm-ayah-pill">آية ٦٥</span> حين اهتزت الأرض... سقطت الفلسفة وبقي الدعاء</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٠- سورة الروم</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-29" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٠- سورة الروم</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-29">
 <li><a href="article191.html">١. <span class="sm-ayah-pill">آية ٤-٥</span> لِلَّهِ الأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ… حين يسقط وهمُ السيطرة ويبقى تدبيرُ الله</a></li>
 <li><a href="article146.html">٢. <span class="sm-ayah-pill">آية ٤١</span> حين تتمرد حلقة في كون يسبح الله</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٢- سورة السجدة</div><ul class="sm-links"><li><a href="article49.html">١. <span class="sm-ayah-pill">آية ١٢</span> رؤوس انحنت... لكن بعد أن أُغلق باب الرجعة</a></li><li><a href="articles/article434.html">٢. <span class="sm-ayah-pill">آية ١٢</span> نَاكِسُو رُؤُوسِهِمْ... حين ينتهي زمن المكابرة ويبدأ زمن الحسرة</a></li><li><a href="articles/article404.html">٣. <span class="sm-ayah-pill">آية ١٤</span> يا نفسُ، أَغَرَّكِ سرابُ الدنيا حتى نسيتِ يومَ اللقاء؟!</a></li><li><a href="articles/article240.html">٤. <span class="sm-ayah-pill">آية ١٥-١٧</span> «حين تتجافى الأجساد… وتحيا القلوب»</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٣- سورة الأحزاب</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-30" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٢- سورة السجدة</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-30"><li><a href="article49.html">١. <span class="sm-ayah-pill">آية ١٢</span> رؤوس انحنت... لكن بعد أن أُغلق باب الرجعة</a></li><li><a href="articles/article434.html">٢. <span class="sm-ayah-pill">آية ١٢</span> نَاكِسُو رُؤُوسِهِمْ... حين ينتهي زمن المكابرة ويبدأ زمن الحسرة</a></li><li><a href="articles/article404.html">٣. <span class="sm-ayah-pill">آية ١٤</span> يا نفسُ، أَغَرَّكِ سرابُ الدنيا حتى نسيتِ يومَ اللقاء؟!</a></li><li><a href="articles/article240.html">٤. <span class="sm-ayah-pill">آية ١٥-١٧</span> «حين تتجافى الأجساد… وتحيا القلوب»</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-31" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٣- سورة الأحزاب</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-31">
 <li><a href="article142.html">١. <span class="sm-ayah-pill">آية ٦</span> أمهات المؤمنين... بيوت الوحي التي لا تطفئها سهام الافتراء</a></li>
 <li><a href="article151.html">٢. <span class="sm-ayah-pill">آية ٥٦</span> بوابة النور... حين يفتح الله لعباده باب المحبة</a></li>
 <li><a href="article33-tuqallabu-wujuhuhum.html">٣. <span class="sm-ayah-pill">آية ٦٦</span> حين تُقلَّب وجوههم في النار</a></li>
 <li><a href="articles/article517.html">٤. <span class="sm-ayah-pill">آيات ٦٦-٦٨</span> يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِي النَّارِ… حين يكتشف الأتباع أن طاعة الطواغيت كانت طريقهم إلى الهلاك!</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٤- سورة سبأ</div><ul class="sm-links"><li><a href="articles/article475.html">١. <span class="sm-ayah-pill">آية ١٢</span> مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article473.html">٢. <span class="sm-ayah-pill">آية ١٢</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article412.html">٣. <span class="sm-ayah-pill">آيات ١٥-١٩</span> سبأ بين النعمة والبطر: حين يتحول الرخاء إلى نقمة، ويصبح طلب الزيادة سببًا في زوال النعمة</a></li>
+<div class="sm-group"><button aria-controls="smg-32" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٤- سورة سبأ</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-32"><li><a href="articles/article475.html">١. <span class="sm-ayah-pill">آية ١٢</span> مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article473.html">٢. <span class="sm-ayah-pill">آية ١٢</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article412.html">٣. <span class="sm-ayah-pill">آيات ١٥-١٩</span> سبأ بين النعمة والبطر: حين يتحول الرخاء إلى نقمة، ويصبح طلب الزيادة سببًا في زوال النعمة</a></li>
 
 <li><a href="articles/article312.html">٤. <span class="sm-ayah-pill">آية ٣٣</span> حين يصبح الاستضعاف عذرًا لبيع الدين</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٥- سورة فاطر</div><ul class="sm-links"><li><a href="article123.html">١. <span class="sm-ayah-pill">آية ٢</span> إذا فتح الله أبواب رحمته</a></li>
+<div class="sm-group"><button aria-controls="smg-33" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٥- سورة فاطر</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-33"><li><a href="article123.html">١. <span class="sm-ayah-pill">آية ٢</span> إذا فتح الله أبواب رحمته</a></li>
 <li><a href="articles/article418.html">٢. <span class="sm-ayah-pill">آية ٦</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
 <li><a href="articles/article419.html">٣. <span class="sm-ayah-pill">آية ٦</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="article80.html">٤. <span class="sm-ayah-pill">آية ٣٤</span> يوم يموت الحزن إلى الأبد</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٦- سورة يس</div><ul class="sm-links"><li><a href="article59.html">١. <span class="sm-ayah-pill">آية ٩</span> حين تُغلق نوافذ الروح</a></li>
+<div class="sm-group"><button aria-controls="smg-34" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٦- سورة يس</span><span class="sm-verse">٦ مقالاً</span></button>
+<ul class="sm-links" id="smg-34"><li><a href="article59.html">١. <span class="sm-ayah-pill">آية ٩</span> حين تُغلق نوافذ الروح</a></li>
 <li><a href="articles/article400.html">٢. <span class="sm-ayah-pill">آية ١٢</span> خواطر السلجوقي: ما يبقى بعد الموت؟</a></li>
 <li><a href="articles/article419.html">٣. <span class="sm-ayah-pill">آية ٢٠</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article413.html">٤. <span class="sm-ayah-pill">آية ٢٩</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
 <li><a href="article145.html">٥. <span class="sm-ayah-pill">آية ٣٠</span> يا حسرة على العباد... حين يطرق الحق الأبواب ويختار الناس الظلام</a></li>
 <li><a href="articles/article414.html">٦. <span class="sm-ayah-pill">آيات ٥١، ٥٩</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٧- سورة الصافات</div><ul class="sm-links"><li><a href="article71.html">١. <span class="sm-ayah-pill">آية ١١</span> بين قبضة الطين وعظمة الكون</a></li>
+<div class="sm-group"><button aria-controls="smg-35" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٧- سورة الصافات</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-35"><li><a href="article71.html">١. <span class="sm-ayah-pill">آية ١١</span> بين قبضة الطين وعظمة الكون</a></li>
 <li><a href="article120.html">٢. <span class="sm-ayah-pill">آية ٢٢-٢٣</span> حين يُحشر الأشباه مع الأشباه</a></li>
 <li><a href="articles/article417.html">٣. <span class="sm-ayah-pill">آية ١٤٥</span> السَّامِرِيُّ... أَشَخْصِيَّةٌ انْتَهَى دَوْرُهَا أَمْ أَنَّ لَهَا مَوْعِدًا وَدَوْرًا قَادِمًا؟</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٨- سورة ص</div><ul class="sm-links"><li><a href="articles/article473.html">١. <span class="sm-ayah-pill">آيات ٣٠–٣٧</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article474.html">٢. <span class="sm-ayah-pill">آيات ٣٤–٣٥</span> سليمان عليه السلام... من تعليم الوحي إلى اكتشاف سنن الكون</a></li><li><a href="articles/article475.html">٣. <span class="sm-ayah-pill">آيات ٣٤–٣٨</span> مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article408.html">٤. <span class="sm-ayah-pill">آيات ٤٣-٤٤</span> أسرار ابتلاء أيوب عليه السلام: هل كان الضِّغث مفتاح الوفاء بالديون أم عقوبة للزوجة؟</a></li>
+<div class="sm-group"><button aria-controls="smg-36" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٨- سورة ص</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-36"><li><a href="articles/article473.html">١. <span class="sm-ayah-pill">آيات ٣٠–٣٧</span> سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article474.html">٢. <span class="sm-ayah-pill">آيات ٣٤–٣٥</span> سليمان عليه السلام... من تعليم الوحي إلى اكتشاف سنن الكون</a></li><li><a href="articles/article475.html">٣. <span class="sm-ayah-pill">آيات ٣٤–٣٨</span> مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article408.html">٤. <span class="sm-ayah-pill">آيات ٤٣-٤٤</span> أسرار ابتلاء أيوب عليه السلام: هل كان الضِّغث مفتاح الوفاء بالديون أم عقوبة للزوجة؟</a></li>
 
 <li><a href="articles/article244.html">٥. <span class="sm-ayah-pill">آية ٦٢-٦٣</span> ✍️🔥 لا تَبَالِ... فالعاقبة هناك! 🔥✍️</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٣٩- سورة الزمر</div><ul class="sm-links"><li><a href="article186.html">١. <span class="sm-ayah-pill">آية ٣</span> حين يصبح القرب من الله حُجّةً للشرك: «ما نعبدهم إلا ليقرّبونا إلى الله زُلْفَى»</a></li>
+<div class="sm-group"><button aria-controls="smg-37" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣٩- سورة الزمر</span><span class="sm-verse">٨ مقالاً</span></button>
+<ul class="sm-links" id="smg-37"><li><a href="article186.html">١. <span class="sm-ayah-pill">آية ٣</span> حين يصبح القرب من الله حُجّةً للشرك: «ما نعبدهم إلا ليقرّبونا إلى الله زُلْفَى»</a></li>
 <li><a href="article160.html">٢. <span class="sm-ayah-pill">آية ٤٦</span> حين تضيق الأرض... فارفع قلبك إلى فاطر السماء</a></li>
 <li><a href="article124.html">٣. <span class="sm-ayah-pill">آية ٥٣</span> حين تتكسر القلوب على أعتاب المغفرة</a></li>
 <li><a href="article129.html">٤. <span class="sm-ayah-pill">آية ٥٣</span> حين تتكسر القلوب على أعتاب المغفرة (مقال آخر)</a></li>
 <li><a href="articles/article420.html">٥. <span class="sm-ayah-pill">آية ٥٣</span> مناجاة في الثلث الأخير من الليل... حين تنام العيون وتستيقظ الأرواح على باب الله</a></li>
 <li><a href="articles/article414.html">٦. <span class="sm-ayah-pill">آيات ٥٦، ٦٨-٦٩</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
 <li><a href="articles/article369.html">٧. <span class="sm-ayah-pill">آية ٦٨-٧٠</span> ونحن نلهث وراء الدنيا… فإذا بالصور يُنفخ فيه، وإذا الأرض تشرق بنور ربها!</a></li><li><a href="articles/article456.html">٨. <span class="sm-ayah-pill">آيات ٦٩–٧٠</span> مائدة القرآن… لكل آية عالمها، ويوم القيامة يشرق كل شيء بنور ربها</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤٠- سورة غافر</div><ul class="sm-links"><li>
+<div class="sm-group"><button aria-controls="smg-38" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٠- سورة غافر</span><span class="sm-verse">٩ مقالاً</span></button>
+<ul class="sm-links" id="smg-38"><li>
 <a href="articles/article496.html">١. <span class="sm-ayah-pill">آيتا ١٠–١١</span> حين يعترفون بالحقيقة بعد فوات الأوان!</a>
 </li>
 <li><a href="articles/article418.html">٢. <span class="sm-ayah-pill">آيات ٢٣-٢٤، ٣٦-٣٧</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
@@ -526,148 +571,203 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="article179.html">٦. <span class="sm-ayah-pill">آية ٢٦</span> حين يتحول الطاغوت إلى «محامٍ عن الفضيلة»: ذَرُونِي أَقْتُلْ مُوسَى! (مقال ثالث)</a></li>
 <li><a href="articles/article419.html">٧. <span class="sm-ayah-pill">آيات ٢٨، ٣٦-٣٧</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article411.html">٨. <span class="sm-ayah-pill">آيات ٣٦-٣٧</span> الصرح الفرعوني بين صناعة الزجاج ورصد السماء: قراءة تدبّرية في طلب فرعون من هامان وعلوم المصريين القدماء</a></li><li><a href="articles/article470.html">٩. <span class="sm-ayah-pill">آية ٣٩</span> الدنيا دارُ ممرٍّ، والآخرة دارُ القرار</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤١- سورة فصلت</div><ul class="sm-links"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آيات ١٥، ١٧</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
+<div class="sm-group"><button aria-controls="smg-39" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤١- سورة فصلت</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-39"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آيات ١٥، ١٧</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li>
 <li><a href="article223.html">٢. <span class="sm-ayah-pill">آية ٢٤</span> حين ينتهي زمن الاعتذار: تأملات في قوله تعالى ﴿فَإِن يَصْبِرُوا فَالنَّارُ مَثْوًى لَّهُمْ ۖ وَإِن يَسْتَعْتِبُوا فَمَا هُم مِّنَ الْمُعْتَبِينَ﴾</a></li>
 <li><a href="articles/article519.html">٣. <span class="sm-ayah-pill">آيات ٣٠-٣٣</span> ﴿رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا﴾… حين يكون الله وليَّك، فلا خوفٌ من المستقبل ولا حزنٌ على ما فات</a></li>
 <li><a href="article192.html">٤. <span class="sm-ayah-pill">آية ٤٠</span> بينَ لَهِيبِ الإلقاءِ وَسَكِينَةِ الأمان: حين تسقط الأقنعة… ولا يبقى إلا ما قدّم القلبُ والإنسان</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤٢- سورة الشورى</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-40" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٢- سورة الشورى</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-40">
 <li><a href="article173.html">١. <span class="sm-ayah-pill">آية ٢٠</span> أنت لا تعيش فقط… أنت تحرث!</a></li>
 <li><a href="articles/article502.html">٢. <span class="sm-ayah-pill">آية ٢٠</span> حين تكون الدنيا مزرعة والآخرة موسم الحصاد</a></li>
 <li><a href="article27-tashri-lighayrillah.html">٣. <span class="sm-ayah-pill">آية ٢١</span> حين يصبح التشريع لغير الله</a></li>
 <li><a href="articles/article235.html">٤. <span class="sm-ayah-pill">آية ٢١</span> حين يتحول التشريع إلى خصومة مع الوحي: «أَمْ لَهُمْ شُرَكَاءُ شَرَعُوا لَهُم...»</a></li>
 <li><a href="article165.html">٥. <span class="sm-ayah-pill">آية ٤٧</span> استجيبوا لربكم... قبل أن يُغلق الباب ويُطوى الكتاب</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٤٣- سورة الزخرف</div><ul class="sm-links"><li><a href="articles/article415.html">١. <span class="sm-ayah-pill">آية ٦٧</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٤٤- سورة الدخان</div><ul class="sm-links"><li><a href="article5-yawm-albatsha.html">١. <span class="sm-ayah-pill">آية ١٦</span> يوم البطشة الكبرى</a></li><li><a href="articles/article439.html">٢. <span class="sm-ayah-pill">آية ١٦</span> خواطر السلجوقي — ﴿يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَىٰ إِنَّا مُنْتَقِمُونَ﴾</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤٥- سورة الجاثية</div><ul class="sm-links"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آية ٢٨</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٤٧- سورة محمد</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-41" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٣- سورة الزخرف</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-41"><li><a href="articles/article415.html">١. <span class="sm-ayah-pill">آية ٦٧</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li></ul></div><div class="sm-group"><button aria-controls="smg-42" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٤- سورة الدخان</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-42"><li><a href="article5-yawm-albatsha.html">١. <span class="sm-ayah-pill">آية ١٦</span> يوم البطشة الكبرى</a></li><li><a href="articles/article439.html">٢. <span class="sm-ayah-pill">آية ١٦</span> خواطر السلجوقي — ﴿يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَىٰ إِنَّا مُنْتَقِمُونَ﴾</a></li>
+<li><a href="articles/article521.html">٣. <span class="sm-ayah-pill">آية ٢٩</span> أَتَبْكِي السَّمَاءُ وَالْأَرْضُ عَلَى مَنْ مَاتَ؟!</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-43" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٥- سورة الجاثية</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-43"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آية ٢٨</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><button aria-controls="smg-44" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٧- سورة محمد</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-44">
 <li><a href="article74.html">١. <span class="sm-ayah-pill">آية ٦</span> الطريق الذي لا يضل سالكه</a></li>
 <li><a href="article166.html">٢. <span class="sm-ayah-pill">آية ٩</span> حين يُكره حكم الله… تُطفأ مصابيح العمل</a></li>
 <li><a href="article136.html">٣. <span class="sm-ayah-pill">آية ٢٤</span> حين يفتح القرآن أبواب القلوب: رحلة التدبر من التلاوة إلى الحياة</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٤٨- سورة الفتح</div><ul class="sm-links"><li><a href="articles/article491.html">١. <span class="sm-ayah-pill">آية ١٦</span> القوم أولو بأس شديد: امتداد دلالة الآية إلى ما بعد وفاة الرسول ﷺ</a></li><li><a href="article218.html">٢. <span class="sm-ayah-pill">آية ١٨</span> آية الرضوان: حين سكنت القلوب تحت الشجرة… ففتح الله أبواب السماء</a></li>
+<div class="sm-group"><button aria-controls="smg-45" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٨- سورة الفتح</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-45"><li><a href="articles/article491.html">١. <span class="sm-ayah-pill">آية ١٦</span> القوم أولو بأس شديد: امتداد دلالة الآية إلى ما بعد وفاة الرسول ﷺ</a></li><li><a href="article218.html">٢. <span class="sm-ayah-pill">آية ١٨</span> آية الرضوان: حين سكنت القلوب تحت الشجرة… ففتح الله أبواب السماء</a></li>
 <li><a href="articles/article466.html">٣. <span class="sm-ayah-pill">آية ٢٩</span> من طعن في الصحابة فقد طعن في شهادة القرآن لهم</a></li>
 <li><a href="article122.html">٤. <span class="sm-ayah-pill">آية ٢٩</span> والذين معه شهادة السماء التي تسقط كل شبهة</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٤٩- سورة الحجرات</div><ul class="sm-links"><li><a href="article70.html">١. <span class="sm-ayah-pill">آية ٢-٣</span> حين يكون الأدب مع رسول الله ﷺ ميزان الإيمان</a></li>
+<div class="sm-group"><button aria-controls="smg-46" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤٩- سورة الحجرات</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-46"><li><a href="article70.html">١. <span class="sm-ayah-pill">آية ٢-٣</span> حين يكون الأدب مع رسول الله ﷺ ميزان الإيمان</a></li>
 <li><a href="articles/article489.html">٢. <span class="sm-ayah-pill">آية ٧</span> بأيِّ دينٍ تطعنون في إيمان الصحابة؟</a></li><li><a href="articles/article415.html">٣. <span class="sm-ayah-pill">آية ١٠</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٥٠- سورة ق</div><ul class="sm-links"><li><a href="articles/article477.html">١. <span class="sm-ayah-pill">آيات ١٩–٣٥</span> من سَكْرة الموت إلى سلام الخلود</a></li><li><a href="articles/article414.html">٢. <span class="sm-ayah-pill">آيات ٢٢، ٣١</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٥١- سورة الذاريات</div><ul class="sm-links"><li><a href="article163.html">١. <span class="sm-ayah-pill">آية ٧</span> حين تنسج السماء رسالتها في قلب الإنسان</a></li><li><a href="article53.html">٢. <span class="sm-ayah-pill">آية ٧-٨</span> بين نسيج السماء واضطراب القلوب</a></li><li><a href="articles/article441.html">٣. <span class="sm-ayah-pill">آيات ١٥-١٩</span> ﴿مَقَامُ الْمُحْسِنِينَ﴾</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٥٣- سورة النجم</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-47" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥٠- سورة ق</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-47"><li><a href="articles/article477.html">١. <span class="sm-ayah-pill">آيات ١٩–٣٥</span> من سَكْرة الموت إلى سلام الخلود</a></li><li><a href="articles/article414.html">٢. <span class="sm-ayah-pill">آيات ٢٢، ٣١</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><button aria-controls="smg-48" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥١- سورة الذاريات</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-48"><li><a href="article163.html">١. <span class="sm-ayah-pill">آية ٧</span> حين تنسج السماء رسالتها في قلب الإنسان</a></li><li><a href="article53.html">٢. <span class="sm-ayah-pill">آية ٧-٨</span> بين نسيج السماء واضطراب القلوب</a></li><li><a href="articles/article441.html">٣. <span class="sm-ayah-pill">آيات ١٥-١٩</span> ﴿مَقَامُ الْمُحْسِنِينَ﴾</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-49" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥٣- سورة النجم</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-49">
 <li><a href="article225.html">١. <span class="sm-ayah-pill">آية ٣٢</span> بوابة الأوابين… حين يعرف الله ضعفك ويعرف قلبك</a></li>
 <li><a href="articles/article354.html">٢. <span class="sm-ayah-pill">آية ٤٣-٤٤</span> حين يضحك القلب وحين تفيض العين… ﴿وَأَنَّهُ هُوَ أَضْحَكَ وَأَبْكَى﴾</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٥٥- سورة الرحمن</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-50" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥٥- سورة الرحمن</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-50">
 <li><a href="article14-allama-alquran.html">١. <span class="sm-ayah-pill">آية ١-٤</span> قبل أن يُخلق الإنسان كان القرآن</a></li>
 <li><a href="article75.html">٢. <span class="sm-ayah-pill">آية ٧-٩</span> حين يقوم الكون على ميزان</a></li>
 
 <li><a href="articles/article375.html">٣. <span class="sm-ayah-pill">آية ٢٦-٢٧</span> حين تنطفئ الدنيا ويبقى وجه ربك ذو الجلال والإكرام</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٥٧- سورة الحديد</div><ul class="sm-links"><li><a href="articles/article463.html">١. <span class="sm-ayah-pill">آية ٣</span> هو الأول والآخر والظاهر والباطن</a></li>
+<div class="sm-group"><button aria-controls="smg-51" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥٧- سورة الحديد</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-51"><li><a href="articles/article463.html">١. <span class="sm-ayah-pill">آية ٣</span> هو الأول والآخر والظاهر والباطن</a></li>
 <li><a href="article51.html">٢. <span class="sm-ayah-pill">آية ١٢</span> حين يسعى النور ويتخلف الظلام</a></li>
 <li><a href="article55.html">٣. <span class="sm-ayah-pill">آية ١٤-١٥</span> خلف السور... حين ينطق الصمت ويسقط القناع</a></li>
 <li><a href="article107.html">٤. <span class="sm-ayah-pill">آية ٢٠</span> حين تتحول الخضرة إلى حطام</a></li>
 <li><a href="article108.html">٥. <span class="sm-ayah-pill">آية ٢٠</span> حين تتحول الخضرة إلى حطام (مقال ثانٍ)</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٥٨- سورة المجادلة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-52" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥٨- سورة المجادلة</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-52">
 <li><a href="article37.html">١. <span class="sm-ayah-pill">آية ٧</span> حين يكون الله رابع النجوى</a></li>
 <li><a href="articles/article323.html">٢. <span class="sm-ayah-pill">آية ١١</span> القرآن يرفعك قبل أن يرفعك</a></li>
 <li><a href="articles/article330.html">٣. <span class="sm-ayah-pill">آية ٢٢</span> حين تتعارض رابطة الإيمان مع رابطة الظلم</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٥٩- سورة الحشر</div><ul class="sm-links"><li><a href="articles/article422.html">١. <span class="sm-ayah-pill">آية ٢</span> أول الحشر... بداية المشهد الذي لم تنكشف نهايته بعد!</a></li><li><a href="articles/article401.html">٢. <span class="sm-ayah-pill">آية ١٨</span> فلسفة الحياة والموت</a></li><li><a href="articles/article321.html">٣. <span class="sm-ayah-pill">آية ٢١</span> حين يخشع الجبل ولا يخشع القلب</a></li><li><a href="articles/article433.html">٤. <span class="sm-ayah-pill">آيات ٢٢-٢٤</span> أسماء الله الحسنى... حين تتحول معرفة الله إلى حياة</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٦٠- سورة الممتحنة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-53" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥٩- سورة الحشر</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-53"><li><a href="articles/article422.html">١. <span class="sm-ayah-pill">آية ٢</span> أول الحشر... بداية المشهد الذي لم تنكشف نهايته بعد!</a></li><li><a href="articles/article401.html">٢. <span class="sm-ayah-pill">آية ١٨</span> فلسفة الحياة والموت</a></li><li><a href="articles/article321.html">٣. <span class="sm-ayah-pill">آية ٢١</span> حين يخشع الجبل ولا يخشع القلب</a></li><li><a href="articles/article433.html">٤. <span class="sm-ayah-pill">آيات ٢٢-٢٤</span> أسماء الله الحسنى... حين تتحول معرفة الله إلى حياة</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-54" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦٠- سورة الممتحنة</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-54">
 <li><a href="article143.html">١. <span class="sm-ayah-pill">آية ٤</span> حين تنكشف الحدود... وتُولد الهوية الإيمانية</a></li>
 <li><a href="articles/article512.html">٢. <span class="sm-ayah-pill">آية ٤</span> مِلَّةُ إِبْرَاهِيمَ… لا إيمانٌ بالله فحسب، بل كفرٌ بالطاغوت وأهله وعبادته</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٦١- سورة الصف</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-55" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦١- سورة الصف</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-55">
 <li><a href="articles/article249.html">١. <span class="sm-ayah-pill">آية ١</span> 🌌 حين يسبّح الكون ويغفل الإنسان: رحلة القلب في موكب التسبيح</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٦٢- سورة الجمعة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-56" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦٢- سورة الجمعة</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-56">
 <li><a href="articles/article377.html">١. <span class="sm-ayah-pill">آية ٥</span> حين يحمل المرءُ كتابَ الله ولا يحمل قلبُه هدايته: مأساة العلم بلا عمل، والدين بلا أمانة</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٦٩- سورة الحاقة</div><ul class="sm-links"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آيات ١-٨، ١١</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٧٣- سورة المزمل</div><ul class="sm-links"><li><a href="articles/article395.html">١. <span class="sm-ayah-pill">آية ٦</span> إِنَّ نَاشِئَةَ اللَّيْلِ: قيام الليل ومجاهدة النفس واستقامة القول | خواطر السلجوقي</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٧٤- سورة المدثر</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-57" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦٩- سورة الحاقة</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-57"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آيات ١-٨، ١١</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li></ul></div><div class="sm-group"><button aria-controls="smg-58" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧٣- سورة المزمل</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-58"><li><a href="articles/article395.html">١. <span class="sm-ayah-pill">آية ٦</span> إِنَّ نَاشِئَةَ اللَّيْلِ: قيام الليل ومجاهدة النفس واستقامة القول | خواطر السلجوقي</a></li></ul></div><div class="sm-group"><button aria-controls="smg-59" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧٤- سورة المدثر</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-59">
 <li><a href="article155.html">١. <span class="sm-ayah-pill">آية ٨-١٠</span> حين يخرس العالم... ويتكلم الناقور</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٧٥- سورة القيامة</div><ul class="sm-links"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آيات ١٣-١٥</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٧٦- سورة الإنسان</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-60" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧٥- سورة القيامة</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-60"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آيات ١٣-١٥</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
+<li><a href="articles/article530.html">٢. <span class="sm-ayah-pill">آيات ١٤-١٥</span> حين يكون الإنسان شاهداً على نفسه!</a></li></ul></div><div class="sm-group"><button aria-controls="smg-61" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧٦- سورة الإنسان</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-61">
 <li><a href="article137.html">١. <span class="sm-ayah-pill">آية ١</span> سورة الإنسان... حين يأخذ القرآن بيد الروح من العدم إلى الخلود</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٧٨- سورة النبأ</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-62" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧٨- سورة النبأ</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-62">
 <li><a href="article72.html">١. <span class="sm-ayah-pill">آية ١٨-٢٦</span> حين تُطوى الدنيا</a></li>
 <li><a href="article161.html">٢. <span class="sm-ayah-pill">آية ٣٠</span> حين لا تبقى إلا الزيادة في العذاب... رسالة إلى كل قلب قبل فوات الأوان</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٧٩- سورة النازعات</div><ul class="sm-links"><li><a href="articles/article418.html">١. <span class="sm-ayah-pill">آية ٢٤</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
-<li><a href="articles/article414.html">٢. <span class="sm-ayah-pill">آيات ٣٦، ٤٦</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٨٠- سورة عبس</div><ul class="sm-links"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آيات ٣٤-٣٧</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
-<li><a href="articles/article415.html">٢. <span class="sm-ayah-pill">آيات ٣٤-٣٧</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٨١- سورة التكوير</div><ul class="sm-links"><li><a href="article95.html">١. <span class="sm-ayah-pill">آية ١-١٤</span> بعد اثنتي عشرة «إذا»... حين لا يبقى معك إلا ما أحضرت</a></li>
+<div class="sm-group"><button aria-controls="smg-63" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧٩- سورة النازعات</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-63"><li><a href="articles/article418.html">١. <span class="sm-ayah-pill">آية ٢٤</span> هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
+<li><a href="articles/article414.html">٢. <span class="sm-ayah-pill">آيات ٣٦، ٤٦</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div><div class="sm-group"><button aria-controls="smg-64" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٠- سورة عبس</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-64"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آيات ٣٤-٣٧</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
+<li><a href="articles/article415.html">٢. <span class="sm-ayah-pill">آيات ٣٤-٣٧</span> حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li></ul></div><div class="sm-group"><button aria-controls="smg-65" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨١- سورة التكوير</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-65"><li><a href="article95.html">١. <span class="sm-ayah-pill">آية ١-١٤</span> بعد اثنتي عشرة «إذا»... حين لا يبقى معك إلا ما أحضرت</a></li>
 <li><a href="articles/article414.html">٢. <span class="sm-ayah-pill">آيات ١٠-١٤</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
 <li><a href="article7-alkhunnas.html">٣. <span class="sm-ayah-pill">آية ١٥-١٦</span> الخنس الجوار الكنس</a></li>
 <li><a href="article73.html">٤. <span class="sm-ayah-pill">آية ١٥-١٩</span> حين يقسم الله بالمختفي والراحل</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٢- سورة الانفطار</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-66" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٢- سورة الانفطار</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-66">
 <li><a href="articles/article484.html">١. <span class="sm-ayah-pill">آيات ٦–٨</span> ﴿يَا أَيُّهَا الْإِنسَانُ مَا غَرَّكَ بِرَبِّكَ الْكَرِيمِ﴾</a></li>
 <li><a href="articles/article485.html">٢. <span class="sm-ayah-pill">آيات ٦–٨</span> ما غرّك بربك الكريم؟ حين يتحوّل كرم الله إلى حجة على الإنسان</a></li>
-</ul></div><div class="sm-group"><div class="sm-group-name">٨٣- سورة المطففين</div><ul class="sm-links">
+</ul></div><div class="sm-group"><button aria-controls="smg-67" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٣- سورة المطففين</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-67">
 <li><a href="article119.html">١. <span class="sm-ayah-pill">آية ١٤</span> حين يصدأ القلب وتُطفأ مصابيح الهداية</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٤- سورة الانشقاق</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-68" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٤- سورة الانشقاق</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-68">
 <li><a href="article58.html">١. <span class="sm-ayah-pill">آية ٦</span> من صرخة المهد إلى لقاء الرب</a></li>
 <li><a href="article52.html">٢. <span class="sm-ayah-pill">آية ٧-٩</span> بين العرض والنجاة</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٥- سورة البروج</div><ul class="sm-links"><li><a href="article197.html">١. <span class="sm-ayah-pill">آية ٤-٧</span> مواكب الشهادة ووجوه الطغيان: قراءة في فقه الأخدود وأزلية المعركة</a></li>
+<div class="sm-group"><button aria-controls="smg-69" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٥- سورة البروج</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-69"><li><a href="article197.html">١. <span class="sm-ayah-pill">آية ٤-٧</span> مواكب الشهادة ووجوه الطغيان: قراءة في فقه الأخدود وأزلية المعركة</a></li>
 <li><a href="articles/article419.html">٢. <span class="sm-ayah-pill">آيات ٤-٧</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="article100.html">٣. <span class="sm-ayah-pill">آية ١٠</span> من فوهة الأخدود إلى أبواب الغفور</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٦- سورة الطارق</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-70" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٦- سورة الطارق</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-70">
 <li><a href="article200.html">١. <span class="sm-ayah-pill">آية ١-١٧</span> حين يَثْقُبُ النجمُ ظلامَ السماء وتنكشف السرائر</a></li>
 <li><a href="articles/article374.html">٢. <span class="sm-ayah-pill">آية ٨</span> ﴿ إِنَّهُ عَلَىٰ رَجْعِهِ لَقَادِرٌ ﴾ — خواطر التركماني</a></li>
 <li><a href="article156.html">٣. <span class="sm-ayah-pill">آية ١١-١٤</span> حين يعود الغيث إلى السماء... وينشق القلب للحياة</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٧- سورة الأعلى</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-71" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٧- سورة الأعلى</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-71">
 <li><a href="article26-sabbih-alaala.html">١. <span class="sm-ayah-pill">آية ١</span> سبح اسم ربك الأعلى</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٨- سورة الغاشية</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-72" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٨- سورة الغاشية</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-72">
 <li><a href="article112.html">١. <span class="sm-ayah-pill">السورة كاملة</span> حين تغشى الوجوه الحقيقة</a></li>
 <li><a href="article226.html">٢. <span class="sm-ayah-pill">السورة كاملة</span> الغاشية: حين يستيقظ القلب قبل أن يغشاه المصير</a></li>
 <li><a href="articles/article268.html">٣. <span class="sm-ayah-pill">آيات ٢-٧</span> عَامِلَةٌ نَاصِبَةٌ</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٨٩- سورة الفجر</div><ul class="sm-links"><li><a href="article131.html">١. <span class="sm-ayah-pill">آية ١٥-١٧</span> فلسفة العطاء والمنع: حين يصحح القرآن ميزان الإنسان</a></li>
+<div class="sm-group"><button aria-controls="smg-73" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨٩- سورة الفجر</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-73"><li><a href="article131.html">١. <span class="sm-ayah-pill">آية ١٥-١٧</span> فلسفة العطاء والمنع: حين يصحح القرآن ميزان الإنسان</a></li>
 <li><a href="articles/article414.html">٢. <span class="sm-ayah-pill">آيات ٢٢-٢٤</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٩٠- سورة البلد</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-74" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩٠- سورة البلد</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-74">
 <li><a href="articles/article365.html">١. <span class="sm-ayah-pill">آية ٤</span> وَخُلِقَ الإِنْسَانُ فِي كَبَدٍ</a></li>
 <li><a href="article48.html">٢. <span class="sm-ayah-pill">آية ١٠</span> طريقان إلى السماء... وليس طريقًا إلى الهاوية</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٩١- سورة الشمس</div><ul class="sm-links"><li><a href="articles/article353.html">١. <span class="sm-ayah-pill">آيات ١-١٠</span> من ضياء الشمس إلى أعماق النفس: طريق الفلاح وطريق الخيبة</a></li>
+<div class="sm-group"><button aria-controls="smg-75" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩١- سورة الشمس</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-75"><li><a href="articles/article353.html">١. <span class="sm-ayah-pill">آيات ١-١٠</span> من ضياء الشمس إلى أعماق النفس: طريق الفلاح وطريق الخيبة</a></li>
 <li><a href="articles/article461.html">٢. <span class="sm-ayah-pill">آيات ١–١٠</span> من نظام الكون إلى أسرار النفس… تدبرات في مطلع سورة الشمس</a></li><li><a href="articles/article472.html">٣. <span class="sm-ayah-pill">آيات ٧–١٠</span> تدبّر سورة الشمس: النفس بين فطرة التسوية وإلهام الفجور والتقوى</a></li>
 <li><a href="articles/article460.html">٤. <span class="sm-ayah-pill">آيات ٧–١٠</span> من آيات الآفاق إلى أسرار الأنفس… تدبر في قوله تعالى: ﴿ونفس وما سواها﴾</a></li><li><a href="articles/article479.html">٥. <span class="sm-ayah-pill">آيات ١١–١٥</span> تدبّر وتفسير قصة ثمود في سورة الشمس: الطغيان وعقر الناقة ومكر المفسدين وعاقبة الظالمين</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٩٣- سورة الضحى</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-76" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩٣- سورة الضحى</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-76">
 <li><a href="article34-tuhsi-alniam.html">١. <span class="sm-ayah-pill">آية ١١</span> حين تُحصي النعم يزهر القلب</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٩٤- سورة الشرح</div><ul class="sm-links"><li><a href="articles/article421.html">١. <span class="sm-ayah-pill">آيات ٥-٦</span> حين يشتدُّ العُسرُ، اقتربَ اليُسرُ</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٩٥- سورة التين</div><ul class="sm-links"><li><a href="articles/article506.html">١. <span class="sm-ayah-pill">آيات ٤–٦</span> أحسن تقويم… هل خُلق الإنسان كاملاً ثم تُرك، أم خُلق ليحتاج إلى هداية السماء؟</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٩٦- سورة العلق</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-77" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩٤- سورة الشرح</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-77"><li><a href="articles/article421.html">١. <span class="sm-ayah-pill">آيات ٥-٦</span> حين يشتدُّ العُسرُ، اقتربَ اليُسرُ</a></li></ul></div><div class="sm-group"><button aria-controls="smg-78" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩٥- سورة التين</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-78"><li><a href="articles/article506.html">١. <span class="sm-ayah-pill">آيات ٤–٦</span> أحسن تقويم… هل خُلق الإنسان كاملاً ثم تُرك، أم خُلق ليحتاج إلى هداية السماء؟</a></li></ul></div><div class="sm-group"><button aria-controls="smg-79" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩٦- سورة العلق</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-79">
 <li><a href="articles/article267.html">١. <span class="sm-ayah-pill">آيات ١-٥</span> اقرأ... من العَلَق إلى آفاق العلم</a></li>
 <li><a href="article187.html">٢. <span class="sm-ayah-pill">آية ٦-٨</span> حين يرى الإنسانُ نفسه مستغنيًا: طغيان النعمة وامتحان المال والقوة</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٩٩- سورة الزلزلة</div><ul class="sm-links"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آيات ٦-٨</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
+<div class="sm-group"><button aria-controls="smg-80" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٩٩- سورة الزلزلة</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-80"><li><a href="articles/article414.html">١. <span class="sm-ayah-pill">آيات ٦-٨</span> ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
 <li><a href="article204.html">٢. <span class="sm-ayah-pill">السورة كاملة</span> حين تتكلم الأرض، وتنكشف الأعمال، وتسقط أوهام الغفلة</a></li>
 <li><a href="articles/article327.html">٣. <span class="sm-ayah-pill">السورة كاملة</span> إذا زُلزلت الأرض… يومٌ تتكلم فيه الأرض وتظهر فيه خفايا الإنسان</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١٠١- سورة القارعة</div><ul class="sm-links"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آيات ١-٣</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li></ul></div><div class="sm-group"><div class="sm-group-name">١٠٣- سورة العصر</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-81" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٠١- سورة القارعة</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-81"><li><a href="articles/article413.html">١. <span class="sm-ayah-pill">آيات ١-٣</span> الحَاقَّةُ: حين يستوفي الحقُّ حقَّه، ويتجاوز العذابُ حدود الاحتمال</a></li></ul></div><div class="sm-group"><button aria-controls="smg-82" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٠٣- سورة العصر</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-82">
 <li><a href="article210.html">١. <span class="sm-ayah-pill">السورة كاملة</span> سورة العصر.. سفينة النجاة في بحر الزمن</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١٠٧- سورة الماعون</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-83" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٠٧- سورة الماعون</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-83">
 <li><a href="article119.html">١. <span class="sm-ayah-pill">السورة كاملة</span> حين تموت الرحمة في القلب</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١٠٨- سورة الكوثر</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-84" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٠٨- سورة الكوثر</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-84">
 <li><a href="article138.html">١. <span class="sm-ayah-pill">السورة كاملة</span> الكوثر... حين يسكب الله البلسم على القلوب المجروحة</a></li>
 <li><a href="articles/article349.html">٢. <span class="sm-ayah-pill">السورة كاملة</span> الكوثر: عطاء الخير الكثير وانقطاع طريق الشانئ</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١٠٩- سورة الكافرون</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-85" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١٠٩- سورة الكافرون</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-85">
 <li><a href="article111.html">١. <span class="sm-ayah-pill">السورة كاملة</span> براءة التوحيد</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١١١- سورة المسد</div><ul class="sm-links"><li><a href="articles/article419.html">١. <span class="sm-ayah-pill">آية ١</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
+<div class="sm-group"><button aria-controls="smg-86" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١١١- سورة المسد</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-86"><li><a href="articles/article419.html">١. <span class="sm-ayah-pill">آية ١</span> السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="article206.html">٢. <span class="sm-ayah-pill">السورة كاملة</span> حِينَ يَسْقُطُ الْمَالُ وَالنَّسَبُ وَيَبْقَى مِيزَانُ الله</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">١١٢- سورة الإخلاص</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-87" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١١٢- سورة الإخلاص</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-87">
 <li><a href="article76.html">١. <span class="sm-ayah-pill">آية ١-٤</span> سورة تهدم كل الأصنام في القلب</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١١٣- سورة الفلق</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-88" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١١٣- سورة الفلق</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-88">
 <li><a href="article6-surat-alfalaq.html">١. <span class="sm-ayah-pill">السورة كاملة</span> تفسير السورة سورة الفلق</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">١١٤- سورة الناس</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-89" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١١٤- سورة الناس</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-89">
 <li><a href="article228.html">١. <span class="sm-ayah-pill">آية ١-٦</span> الاعتصام الأخير: ربُّ الناس وملكُ الناس وإلهُ الناس</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">التدبّر الموضوعي والقضايا القرآنية الجامعة</div><ul class="sm-links"><li><a href="article81.html">١. يسألونك... حين كان الوحي يصنع العقول (موضوعي)</a></li><li><a href="article61.html">٢. حين يتكلم اللهيب</a></li><li><a href="article31-ibtila-tamhis.html">٣. حين يبتلي الله وحين يمحص</a></li><li><a href="articles/article324.html">٤. الرفع والاصطفاء.. لماذا اختارك الله للقرآن؟</a></li><li><a href="articles/article388.html">٥. 📖 البداية والنهاية: سرُّ الخلق، وحقيقة الأمانة، ولماذا جاء الإنسان إلى الدنيا؟</a></li><li><a href="articles/article396.html">٦. إذا أراد الله شيئًا: هوّن على نفسك | خواطر السلجوقي</a></li><li><a href="articles/article430.html">٧. حين يصبح الإصلاح فتنة، ويصبح السكوت عن الظلم حكمة!</a></li><li><a href="articles/article440.html">٨. من أطوار الخلق إلى يقين البعث... رحلة الإنسان بين حكمة البداية وحقيقة النهاية</a></li><li><a href="articles/article480.html">٩. مفاتيح فهم ألفاظ القرآن الكريم: بين المعنى اللغوي والشرعي والعرفي</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-90" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>التدبّر الموضوعي والقضايا القرآنية الجامعة</span><span class="sm-verse">٩ مقالاً</span></button>
+<ul class="sm-links" id="smg-90"><li><a href="article81.html">١. يسألونك... حين كان الوحي يصنع العقول (موضوعي)</a></li><li><a href="article61.html">٢. حين يتكلم اللهيب</a></li><li><a href="article31-ibtila-tamhis.html">٣. حين يبتلي الله وحين يمحص</a></li><li><a href="articles/article324.html">٤. الرفع والاصطفاء.. لماذا اختارك الله للقرآن؟</a></li><li><a href="articles/article388.html">٥. 📖 البداية والنهاية: سرُّ الخلق، وحقيقة الأمانة، ولماذا جاء الإنسان إلى الدنيا؟</a></li><li><a href="articles/article396.html">٦. إذا أراد الله شيئًا: هوّن على نفسك | خواطر السلجوقي</a></li><li><a href="articles/article430.html">٧. حين يصبح الإصلاح فتنة، ويصبح السكوت عن الظلم حكمة!</a></li><li><a href="articles/article440.html">٨. من أطوار الخلق إلى يقين البعث... رحلة الإنسان بين حكمة البداية وحقيقة النهاية</a></li><li><a href="articles/article480.html">٩. مفاتيح فهم ألفاظ القرآن الكريم: بين المعنى اللغوي والشرعي والعرفي</a></li></ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#1B3A5C">
-<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٢. فرعُ السنة النبوية وشروح الحديث <span class="sm-count">٦٤ مقالاً</span></button>
+<div class="sm-branch" style="--bc:#003977">
+<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٢. فرعُ السنة النبوية وشروح الحديث <span class="sm-count">٦٥ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب الفتن والثبات على الدين</div><ul class="sm-links"><li><a href="article63.html">١. القابض على الجمر</a></li>
+<div class="sm-group"><button aria-controls="smg-91" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب الفتن والثبات على الدين</span><span class="sm-verse">١١ مقالاً</span></button>
+<ul class="sm-links" id="smg-91"><li><a href="article63.html">١. القابض على الجمر</a></li>
 <li><a href="article97.html">٢. حين تغربل القلوب قبل الوجوه</a></li>
 <li><a href="article170.html">٣. حين يصبح الإيمان غريباً في القلب: بادروا بالأعمال قبل أن تأتي الفتنة</a></li>
 <li><a href="articles/article263.html">٤. زَمَنُ الصَّبْر... حِينَ يَصِيرُ الثَّبَاتُ عِبَادَةً عَظِيمَة</a></li>
@@ -676,8 +776,9 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article417.html">٧. السَّامِرِيُّ... أَشَخْصِيَّةٌ انْتَهَى دَوْرُهَا أَمْ أَنَّ لَهَا مَوْعِدًا وَدَوْرًا قَادِمًا؟</a></li>
 <li><a href="articles/article419.html">٨. السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article422.html">٩. أول الحشر... بداية المشهد الذي لم تنكشف نهايته بعد!</a></li>
-<li><a href="articles/article447.html">١٠. من سؤال السببية إلى معرفة الله... حين تتحول الفطرة إلى طريق الإيمان، وحين يحاول الشيطان أن يجعل السؤال باباً للكفر</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢. باب الرقائق والمهلكات</div><ul class="sm-links"><li><a href="article45.html">١. أربع مهالك خفية</a></li>
+<li><a href="articles/article447.html">١٠. من سؤال السببية إلى معرفة الله... حين تتحول الفطرة إلى طريق الإيمان، وحين يحاول الشيطان أن يجعل السؤال باباً للكفر</a></li><li><a href="articles/article527.html">١١. الرويبضة حين يتكلم… ويصمت أهل الحكمة!</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-92" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب الرقائق والمهلكات</span><span class="sm-verse">٨ مقالاً</span></button>
+<ul class="sm-links" id="smg-92"><li><a href="article45.html">١. أربع مهالك خفية</a></li>
 <li><a href="article110.html">٢. الظلم حين يتحول إلى ظلمات</a></li>
 <li><a href="article198.html">٣. استظلَّ برهةً ثم انطلق… حين يصبح ظلُّ الدنيا طريقًا إلى الآخرة</a></li>
 <li><a href="article199.html">٤. مسافرون في قطار الزمن… تدبّر في وصية «كأنك غريب»</a></li>
@@ -685,18 +786,21 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article269.html">٦. حِينَ يَحْتَجِبُ الْجَلَالُ بِالنُّورِ</a></li>
 <li><a href="articles/article365.html">٧. حين يفهم الإنسان أن الدنيا دار مكابدة، وأن الراحة الكاملة ليست هنا</a></li>
 <li><a href="articles/article451.html">٨. رسالة شهيد من الفردوس</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣. باب أشراط الساعة والغيبيات</div><ul class="sm-links"><li><a href="article39.html">١. حين يتكلم الغيب (النفس الطيبة)</a></li><li><a href="article134.html">٢. حوار مع أكبر فتنة عرفتها البشرية — حديث الجساسة</a></li><li><a href="article135.html">٣. حين يكتب الله الفتح: خارطة النبوة من جزيرة العرب إلى آخر الزمان</a></li><li><a href="article175.html">٤. حين يخفُّ الدين فتثقل الفتنة… صلابة اليقين في زمن الدجال</a></li><li><a href="article176.html">٥. حين تتحول النعمة إلى فتنة… قراءة تدبرية في حديثٍ نبوي عن آخر الزمان</a></li><li><a href="article193.html">٦. حين تنقلب الموازين… ويصبح اللُّكَع أسعد الناس بالدنيا!</a></li><li><a href="article194.html">٧. حين يبهت الوَشْيُ… ويبقى الثوب: غربة التوحيد في آخر الزمان</a></li><li><a href="article195.html">٨. «وَعُدْتُمْ مِنْ حَيْثُ بَدَأْتُمْ»… حين تدور الأيام ويعود الإسلام غريبًا</a></li><li><a href="article202.html">٩. ثلاث سنوات من العطش والجوع… حين تضيق الأرض، ويبقى زاد القلب!</a></li><li><a href="article205.html">١٠. حين يلتقم صاحب القرن قرنه... ويستيقظ القلب قبل أن تأتي النفخة</a></li><li><a href="articles/article238.html">١١. حديث جبريل.. حين نزل الوحي ليبني الإنسان من الظاهر إلى الباطن إلى مقام الإحسان</a></li><li><a href="articles/article245.html">١٢. حين تُمنَع الحقوق وتعود الراية: تأملات في حديث العراق والشام ومصر، وأفق الخلافة في آخر الزمان</a></li><li><a href="articles/article251.html">١٣. جيش عدن أبين... حين تتكلم النبوءة عن رجالٍ يخرجون من اليمن إلى ساحات الملاحم</a></li><li><a href="articles/article264.html">١٤. ستُّ علاماتٍ على طريق الفتن: حين أخبر النبي ﷺ بالمستقبل</a></li><li><a href="articles/article271.html">١٥. المسيح الدجال بين النصوص والواقع</a></li><li><a href="articles/article272.html">١٦. المسيح الدجال بين النصوص والواقع — الحلقة الثانية: هل خرج الدجال من جزيرته؟ وهل هو بيننا الآن؟</a></li><li><a href="articles/article273.html">١٧. الحلقة الثالثة: إبليس والدجال — من أول فتنة إلى أعظم فتنة</a></li><li><a href="articles/article274.html">١٨. المسيح الدجال بين النصوص والواقع — الحلقة الرابعة: أتباع الدجال... من سيكونون؟ وهل ستكون له دولة وجيش وإمبراطورية؟</a></li><li><a href="articles/article275.html">١٩. المسيح الدجال بين النصوص والواقع — الحلقة الخامسة: خوارق الدجال... هل يمكن أن تتشابه مع التكنولوجيا المتطورة؟</a></li><li><a href="articles/article276.html">٢٠. المسيح الدجال بين النصوص والواقع — الحلقة السادسة: الدجال وإبليس... شخصان أم ظهور واحد للفتنة؟</a></li><li><a href="articles/article277.html">٢١. المسيح الدجال بين النصوص والواقع — الحلقة السابعة: الدجال لا يبدأ بعقيدة... بل يبدأ بحاجة الإنسان</a></li><li><a href="articles/article278.html">٢٢. المسيح الدجال بين النصوص والواقع — الحلقة الثامنة: التمهيد للدجال... حين تجتمع الفوضى والجوع واضطراب العقيدة</a></li><li><a href="articles/article279.html">٢٣. المسيح الدجال بين النصوص والواقع — الحلقة التاسعة: من «أنا نبي» إلى «أنا ربكم»… كيف يبدأ هدم العقيدة؟</a></li><li><a href="articles/article280.html">٢٤. المسيح الدجال بين النصوص والواقع — الخاتمة الكبرى: حين تتقاطع أحاديث الدجال مع عالمٍ مضطرب</a></li><li><a href="articles/article296.html">٢٥. مفارقة العصر: حين يكثر القلم ويقلّ العلم</a></li><li><a href="articles/article301.html">٢٦. 🌊⚔️ رجالُ عدنَ أبين… القوةُ الغامضة بين بشارةِ النصر وتحولاتِ آخر الزمان</a></li><li><a href="articles/article304.html">٢٧. ⚔️ صُلْحٌ على حافَةِ المَلاحِم</a></li><li><a href="articles/article306.html">٢٨. أولًا: حديث جيش عدن أبين… قراءة في نشوء القوة والتحولات الإقليمية</a></li><li><a href="articles/article308.html">٢٩. 🏰⚔️ فتحُ المدينة بين البر والبحر بعد الملاحم الكبرى</a></li><li><a href="articles/article314.html">٣٠. 🕌 بنو إسحاق في آخر الزمان</a></li><li><a href="articles/article317.html">٣١. 🖋️ عُدتم من حيث بدأتم</a></li><li><a href="articles/article320.html">٣٢. فهم الفتن بين الميزان الشرعي والواقع الاقتصادي</a></li><li><a href="articles/article325.html">٣٣. ثَلاثَةُ أَجْنَادٍ عَلَى طَرِيقِ التَّحَوُّلَاتِ الْكُبْرَى</a></li><li><a href="articles/article326.html">٣٤. نبوءة «سيصير الأمر جنودًا مجندة» بين الماء والفتنة والقحطاني</a></li><li><a href="articles/article367.html">٣٥. إخبارات النبي ﷺ ودلالتها على نبوته وضرورة تنزيل أحاديث الفتن على الواقع</a></li><li><a href="articles/article371.html">٣٦. من الأحلاس إلى السَّرَّاء، ومن الدُّهيماء إلى الدجّال: قراءة تدبّرية في أحاديث الفتن وتنزيلها على واقع الأمة</a></li><li><a href="articles/article380.html">٣٧. فِتَنُ ما قبل الدجّال: من فتنة الأحلاس والسرّاء إلى الرجل الذي يصطلح الناس عليه، والتمهيد للفتنة الكبرى</a></li><li><a href="articles/article402.html">٣٨. حين يندرس وشي الإسلام ويبقى التوحيد</a></li><li><a href="articles/index_dajjal.html">٣٩. من الميقات المعلوم إلى فتنة الظهور الأخير: إبليس والمسيح الدجّال (بحث مستقل من ثمانية فصول)</a></li><li><a href="articles/article476.html">٤٠. إشكالية الفهم على الظاهر في أحاديث الفتن وأشراط الساعة</a></li><li><a href="articles/article490.html">٤١. حين أخبرنا رسول الله ﷺ أن الأعضاء ستتكلم… هل نرى اليوم بعض شواهد ذلك في تقنية نيورالينك؟</a></li></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤. باب السيرة والأخلاق الاجتماعية</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-93" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب أشراط الساعة والغيبيات</span><span class="sm-verse">٤١ مقالاً</span></button>
+<ul class="sm-links" id="smg-93"><li><a href="article39.html">١. حين يتكلم الغيب (النفس الطيبة)</a></li><li><a href="article134.html">٢. حوار مع أكبر فتنة عرفتها البشرية — حديث الجساسة</a></li><li><a href="article135.html">٣. حين يكتب الله الفتح: خارطة النبوة من جزيرة العرب إلى آخر الزمان</a></li><li><a href="article175.html">٤. حين يخفُّ الدين فتثقل الفتنة… صلابة اليقين في زمن الدجال</a></li><li><a href="article176.html">٥. حين تتحول النعمة إلى فتنة… قراءة تدبرية في حديثٍ نبوي عن آخر الزمان</a></li><li><a href="article193.html">٦. حين تنقلب الموازين… ويصبح اللُّكَع أسعد الناس بالدنيا!</a></li><li><a href="article194.html">٧. حين يبهت الوَشْيُ… ويبقى الثوب: غربة التوحيد في آخر الزمان</a></li><li><a href="article195.html">٨. «وَعُدْتُمْ مِنْ حَيْثُ بَدَأْتُمْ»… حين تدور الأيام ويعود الإسلام غريبًا</a></li><li><a href="article202.html">٩. ثلاث سنوات من العطش والجوع… حين تضيق الأرض، ويبقى زاد القلب!</a></li><li><a href="article205.html">١٠. حين يلتقم صاحب القرن قرنه... ويستيقظ القلب قبل أن تأتي النفخة</a></li><li><a href="articles/article238.html">١١. حديث جبريل.. حين نزل الوحي ليبني الإنسان من الظاهر إلى الباطن إلى مقام الإحسان</a></li><li><a href="articles/article245.html">١٢. حين تُمنَع الحقوق وتعود الراية: تأملات في حديث العراق والشام ومصر، وأفق الخلافة في آخر الزمان</a></li><li><a href="articles/article251.html">١٣. جيش عدن أبين... حين تتكلم النبوءة عن رجالٍ يخرجون من اليمن إلى ساحات الملاحم</a></li><li><a href="articles/article264.html">١٤. ستُّ علاماتٍ على طريق الفتن: حين أخبر النبي ﷺ بالمستقبل</a></li><li><a href="articles/article271.html">١٥. المسيح الدجال بين النصوص والواقع</a></li><li><a href="articles/article272.html">١٦. المسيح الدجال بين النصوص والواقع — الحلقة الثانية: هل خرج الدجال من جزيرته؟ وهل هو بيننا الآن؟</a></li><li><a href="articles/article273.html">١٧. الحلقة الثالثة: إبليس والدجال — من أول فتنة إلى أعظم فتنة</a></li><li><a href="articles/article274.html">١٨. المسيح الدجال بين النصوص والواقع — الحلقة الرابعة: أتباع الدجال... من سيكونون؟ وهل ستكون له دولة وجيش وإمبراطورية؟</a></li><li><a href="articles/article275.html">١٩. المسيح الدجال بين النصوص والواقع — الحلقة الخامسة: خوارق الدجال... هل يمكن أن تتشابه مع التكنولوجيا المتطورة؟</a></li><li><a href="articles/article276.html">٢٠. المسيح الدجال بين النصوص والواقع — الحلقة السادسة: الدجال وإبليس... شخصان أم ظهور واحد للفتنة؟</a></li><li><a href="articles/article277.html">٢١. المسيح الدجال بين النصوص والواقع — الحلقة السابعة: الدجال لا يبدأ بعقيدة... بل يبدأ بحاجة الإنسان</a></li><li><a href="articles/article278.html">٢٢. المسيح الدجال بين النصوص والواقع — الحلقة الثامنة: التمهيد للدجال... حين تجتمع الفوضى والجوع واضطراب العقيدة</a></li><li><a href="articles/article279.html">٢٣. المسيح الدجال بين النصوص والواقع — الحلقة التاسعة: من «أنا نبي» إلى «أنا ربكم»… كيف يبدأ هدم العقيدة؟</a></li><li><a href="articles/article280.html">٢٤. المسيح الدجال بين النصوص والواقع — الخاتمة الكبرى: حين تتقاطع أحاديث الدجال مع عالمٍ مضطرب</a></li><li><a href="articles/article296.html">٢٥. مفارقة العصر: حين يكثر القلم ويقلّ العلم</a></li><li><a href="articles/article301.html">٢٦. 🌊⚔️ رجالُ عدنَ أبين… القوةُ الغامضة بين بشارةِ النصر وتحولاتِ آخر الزمان</a></li><li><a href="articles/article304.html">٢٧. ⚔️ صُلْحٌ على حافَةِ المَلاحِم</a></li><li><a href="articles/article306.html">٢٨. أولًا: حديث جيش عدن أبين… قراءة في نشوء القوة والتحولات الإقليمية</a></li><li><a href="articles/article308.html">٢٩. 🏰⚔️ فتحُ المدينة بين البر والبحر بعد الملاحم الكبرى</a></li><li><a href="articles/article314.html">٣٠. 🕌 بنو إسحاق في آخر الزمان</a></li><li><a href="articles/article317.html">٣١. 🖋️ عُدتم من حيث بدأتم</a></li><li><a href="articles/article320.html">٣٢. فهم الفتن بين الميزان الشرعي والواقع الاقتصادي</a></li><li><a href="articles/article325.html">٣٣. ثَلاثَةُ أَجْنَادٍ عَلَى طَرِيقِ التَّحَوُّلَاتِ الْكُبْرَى</a></li><li><a href="articles/article326.html">٣٤. نبوءة «سيصير الأمر جنودًا مجندة» بين الماء والفتنة والقحطاني</a></li><li><a href="articles/article367.html">٣٥. إخبارات النبي ﷺ ودلالتها على نبوته وضرورة تنزيل أحاديث الفتن على الواقع</a></li><li><a href="articles/article371.html">٣٦. من الأحلاس إلى السَّرَّاء، ومن الدُّهيماء إلى الدجّال: قراءة تدبّرية في أحاديث الفتن وتنزيلها على واقع الأمة</a></li><li><a href="articles/article380.html">٣٧. فِتَنُ ما قبل الدجّال: من فتنة الأحلاس والسرّاء إلى الرجل الذي يصطلح الناس عليه، والتمهيد للفتنة الكبرى</a></li><li><a href="articles/article402.html">٣٨. حين يندرس وشي الإسلام ويبقى التوحيد</a></li><li><a href="articles/index_dajjal.html">٣٩. من الميقات المعلوم إلى فتنة الظهور الأخير: إبليس والمسيح الدجّال (بحث مستقل من ثمانية فصول)</a></li><li><a href="articles/article476.html">٤٠. إشكالية الفهم على الظاهر في أحاديث الفتن وأشراط الساعة</a></li><li><a href="articles/article490.html">٤١. حين أخبرنا رسول الله ﷺ أن الأعضاء ستتكلم… هل نرى اليوم بعض شواهد ذلك في تقنية نيورالينك؟</a></li></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-94" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤. باب السيرة والأخلاق الاجتماعية</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-94">
 <li><a href="article29-hilf-alfudul.html">١. حلف الفضول</a></li>
 <li><a href="article182.html">٢. المرء مع من أحب… حين يتحول الحب إلى طريقٍ إلى الحشر</a></li>
 <li><a href="article184.html">٣. منابر النور… حين يكون الحب لله وحده</a></li>
 <li><a href="articles/article415.html">٤. حين تسقط روابط الدنيا... وتبقى أخوّة الإيمان</a></li>
 <li><a href="articles/article426.html">٥. حين تتنافس القلوب في الصلاة على رسول الله ﷺ</a></li></ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#6b1f35">
-<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٣. فرعُ القصص القرآني والنبوي <span class="sm-count">٢٩ مقالاً</span></button>
+<div class="sm-branch" style="--bc:#8A0028">
+<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٣. فرعُ القصص القرآني والنبوي <span class="sm-count">٣٠ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب قصص الأنبياء والدعوة</div><ul class="sm-links"><li><a href="article66.html">١. شعيب عليه السلام... حين يصبح الغِشُّ ديناً</a></li>
+<div class="sm-group"><button aria-controls="smg-95" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب قصص الأنبياء والدعوة</span><span class="sm-verse">١٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-95"><li><a href="article66.html">١. شعيب عليه السلام... حين يصبح الغِشُّ ديناً</a></li>
 <li><a href="article64.html">٢. حين تتكلم الريح</a></li>
 <li><a href="article42.html">٣. من غيابة الجب إلى عرش البر</a></li>
 <li><a href="article40.html">٤. حين خاف يعقوب على الرسالة</a></li>
@@ -707,14 +811,16 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article417.html">٩. السَّامِرِيُّ... أَشَخْصِيَّةٌ انْتَهَى دَوْرُهَا أَمْ أَنَّ لَهَا مَوْعِدًا وَدَوْرًا قَادِمًا؟</a></li>
 <li><a href="articles/article419.html">١٠. السامري وإبليس وأصحاب الفتن الكبرى في القرآن</a></li>
 <li><a href="articles/article435.html">١١. قصة زكريا ومريم عليهما السلام: هل في قوله تعالى ﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُ﴾ دليل على استحباب الدعاء عند قبور الصالحين؟</a></li>
-<li><a href="articles/article445.html">١٢. العجل بين عقيدة الفراعنة وفتنة بني إسرائيل... قراءة في سر اختيار السامري للعجل ودلالة ذبح البقرة</a></li><li><a href="articles/article457.html">١٣. شجرة الخلد وملك لا يبلى… حين يعرف إبليس مدخل النفس</a></li><li><a href="articles/article501.html">١٤. 🔥 آدم وإبليس... حوار بين التائب الموعود بالرحمة والملعون الموعود بالعذاب!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢. باب الإيمان والابتلاء والثبات</div><ul class="sm-links">
+<li><a href="articles/article445.html">١٢. العجل بين عقيدة الفراعنة وفتنة بني إسرائيل... قراءة في سر اختيار السامري للعجل ودلالة ذبح البقرة</a></li><li><a href="articles/article457.html">١٣. شجرة الخلد وملك لا يبلى… حين يعرف إبليس مدخل النفس</a></li><li><a href="articles/article501.html">١٤. 🔥 آدم وإبليس... حوار بين التائب الموعود بالرحمة والملعون الموعود بالعذاب!</a></li><li><a href="articles/article528.html">١٥. قوم لوط... هل بدأ العذاب بطمس الأبصار؟ تأملات في التوقيت والإشعاع واتجاه النجاة</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-96" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب الإيمان والابتلاء والثبات</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-96">
 <li><a href="article17-ali-ibn-abi-talib.html">١. أمير المؤمنين علي المبتلى المظلوم</a></li>
 <li><a href="article15-bara-aisha.html">٢. حين تمتد الألسنة إلى الطهر</a></li>
 <li><a href="articles/article360.html">٣. رَجُلٌ مِنْ أَقْصَى الْمَدِينَةِ</a></li>
 <li><a href="articles/article421.html">٤. حين يشتدُّ العُسرُ، اقتربَ اليُسرُ</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٣. باب الملك والفتنة والعبرة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-97" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب الملك والفتنة والعبرة</span><span class="sm-verse">١٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-97">
 <li><a href="article30-firawn-qarun.html">١. بين فرعون وقارون</a></li>
 <li><a href="articles/article305.html">٢. 🏔️✨ ذو القرنين بين مشارف الأرض ومغاربها… سدٌّ من الحديد، ورحمةٌ من الرب، ووعدٌ لا يتخلّف</a></li>
 <li><a href="articles/article409.html">٣. قارون بين المال والسلطة: قراءة تدبرية في تحالف الثروة والحكم والاستبداد في قصة موسى عليه السلام</a></li>
@@ -725,31 +831,35 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article422.html">٨. أول الحشر... بداية المشهد الذي لم تنكشف نهايته بعد!</a></li><li><a href="articles/article473.html">٩. سليمان عليه السلام بين فتنة الملك ومسيرة الإنسان في الأرض</a></li><li><a href="articles/article474.html">١٠. سليمان عليه السلام... من تعليم الوحي إلى اكتشاف سنن الكون</a></li><li><a href="articles/article475.html">١١. مُلْكُ سليمان وآفاق المعجزة: حين تتسع مدارك الإنسان لفهم آيات الله</a></li><li><a href="articles/article499.html">١٢. ✍️ داود وسليمان... ملكان تجاوزت رسالتهما حدود بني إسرائيل!</a></li>
 </ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#0d9488">
+<div class="sm-branch" style="--bc:#006159">
 <button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٤. فرعُ الأحكام الفقهية والفتاوى <span class="sm-count">٧ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب فقه الأسرة والفقه المقارن</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-98" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب فقه الأسرة والفقه المقارن</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-98">
 <li><a href="article105.html">١. تمهل الشهوة وانهيار الأسرة</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٢. باب القضاء والتحاكم</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-99" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب القضاء والتحاكم</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-99">
 <li><a href="article16-yusuf-raf-aldhulm.html">١. يوسف بين رفع الظلم والتحاكم</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٣. باب حرمة الأعراض</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-100" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب حرمة الأعراض</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-100">
 <li><a href="article13-tasheea-alfahisha.html">١. حين تتحول الفضيحة إلى تجارة</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٤. باب أصول الفقه ومقاصد الشريعة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-101" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤. باب أصول الفقه ومقاصد الشريعة</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-101">
 <li><a href="article118.html">١. العذر بالجهل بين رحمة الشريعة وعدلها</a></li>
 <li><a href="articles/article335.html">٢. مفاهيم يجب أن تُصحَّح — هل يمنع حديث «لا تُشد الرحال» السفر لزيارة قبور الأنبياء والصالحين؟</a></li>
 <li><a href="articles/article336.html">٣. الذي أوقع الناس في الكفر كما ورد في القرآن</a></li>
 <li><a href="articles/article342.html">٤. ✍️ التأويل السائغ بين رفع الإثم وضبط الأحكام</a></li>
 </ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#2f4a3a">
+<div class="sm-branch" style="--bc:#006429">
 <button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٥. فرعُ أصول الفقه والقواعد الكلية <span class="sm-count">٠ مقالاً</span></button>
 <div class="sm-branch-body">
 </div></div>
-<div class="sm-branch" style="--bc:#7c3aed">
-<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٦. فرعُ السياسة الشرعية والاقتصاد <span class="sm-count">٣٩ مقالاً</span></button>
+<div class="sm-branch" style="--bc:#5D00FC">
+<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٦. فرعُ السياسة الشرعية والاقتصاد <span class="sm-count">٤٣ مقالاً</span></button>
 <div class="sm-branch-body">
 
 
@@ -758,34 +868,41 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 
 
 
-<div class="sm-group"><div class="sm-group-name">١. باب العدل بين الشعوب</div><ul class="sm-links"><li><a href="article36.html">١. ٢. الأكراد في سجلّ العزّة</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٢. باب الطغيان والاستبداد</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-102" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب العدل بين الشعوب</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-102"><li><a href="article36.html">١. الأكراد في سجلّ العزّة</a></li></ul></div><div class="sm-group"><button aria-controls="smg-103" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب الطغيان والاستبداد</span><span class="sm-verse">١٠ مقالاً</span></button>
+<ul class="sm-links" id="smg-103">
 <li><a href="article30-firawn-qarun.html">١. بين فرعون وقارون</a></li>
 <li><a href="article219.html">٢. تروسُ الطغيان… حين يتحوّل الجندي من إنسانٍ إلى أداةٍ في يدِ الظلم</a></li>
 <li><a href="articles/article332.html">٣. مات الوزير... وبقي السؤال الذي لا يملك الطاغية أن يحمي منه صاحبه</a></li><li><a href="articles/article409.html">٤. قارون بين المال والسلطة: قراءة تدبرية في تحالف الثروة والحكم والاستبداد في قصة موسى عليه السلام</a></li>
 <li><a href="articles/article418.html">٥. هامان بين قصر فرعون وقصر فارس: هل نحن أمام شخصيتين أم تجسّد متكرر لنموذج واحد من نماذج إبليس؟</a></li>
 <li><a href="articles/article431.html">٦. لا يحاسب الله الظالم وحده... بل يحاسب الذين ركنوا إليه وصفّقوا له وصنعوا له المجد الزائف</a></li><li><a href="articles/article439.html">٧. خواطر السلجوقي — ﴿يَوْمَ نَبْطِشُ الْبَطْشَةَ الْكُبْرَىٰ إِنَّا مُنْتَقِمُونَ﴾</a></li>
 <li><a href="articles/article493.html">٨. لسنا نريد موت الطاغية... بل نريد ميلاد أمة لا تُنجب الطغاة!</a></li>
-<li><a href="articles/article494.html">٩. قارون وفرعون وهامان... أركان دولة الطغيان الثلاثة: العقيدة والسلطة والمال!</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٣. باب فقه الديار وتصنيفها</div><ul class="sm-links">
-<li><a href="article220.html">١. المعايير الفقهية لتصنيف الديار: دراسة تأصيلية</a></li></ul>
-<div class="sm-group-name">٢. باب العدل بين الشعوب</div><ul class="sm-links">
-
-</ul></div><div class="sm-group"><div class="sm-group-name">٤. باب النصرة والعدل الاجتماعي</div><ul class="sm-links">
+<li><a href="articles/article494.html">٩. قارون وفرعون وهامان... أركان دولة الطغيان الثلاثة: العقيدة والسلطة والمال!</a></li><li><a href="articles/article525.html">١٠. حين يصبح الحب شهادةً على مصير الإنسان</a></li></ul></div><div class="sm-group"><button aria-controls="smg-104" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب فقه الديار وتصنيفها</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-104">
+<li><a href="article220.html">١. المعايير الفقهية لتصنيف الديار: دراسة تأصيلية</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-106" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤. باب النصرة والعدل الاجتماعي</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-106">
 <li><a href="article29-hilf-alfudul.html">١. حلف الفضول</a></li>
-<li><a href="articles/article432.html">٢. بيت المقدس في ميزان النبوة... حين يصبح امتلاك شبر من الأرض أغلى من الدنيا</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٥. باب نقد الواقع السياسي المعاصر</div><ul class="sm-links"><li><a href="articles/article242.html">١. مقال ٢٤٢ «تمام العيش»... عندما تصصبح المظالم مجرد إشعارات يجب كتمها! 😂📵</a></li><li><a href="articles/article241.html">٢. مقال ٢٤١ اسكت عن فساد الحاكم… وإلا أصبحتَ من الخوارج!</a></li><li><a href="article24-alqab-mamlaka.html">٣. ألقاب مملكة ليست في مواضعها</a></li><li><a href="article164.html">٤. اتفاقية "الخيبة المشتركة"… تحالف للدفاع عن كل شيء إلا القدس!</a></li><li><a href="article207.html">٥. الطَّرِيقُ إِلَى سَرَابِ أَنْقَرَةَ: سَنَوَاتُ التِّيهِ فِي صَحَرَاءِ الأُرْدُوغَانِيَّةِ</a></li><li><a href="article216.html">٦. حِينَ تَتَحَوَّلُ قَاعِدَةُ «أَخَفِّ الضَّرَرَيْنِ» إِلَى جِسْرٍ لِتَمْكِينِ الضَّرَرِ الأَكْبَرِ</a></li><li><a href="article229.html">٧. سيفُ السُّنّة في المولد… وغمدُه في موسم الرياض!</a></li><li><a href="articles/article236.html">٨. مسلمٌ يمشي بمحاذاة الحائط… حتى لا تصيبه الحقيقة!</a></li><li><a href="articles/article250.html">٩. 🔪🇮🇷 ترامب وموس إيران: عندما يتحول «بلاع الموس» إلى سياسة دولية 😂🌎💣</a></li><li><a href="articles/article283.html">١٠. ⚔️🔥 اليمن على حافة التحول الكبير</a></li><li><a href="articles/article298.html">١١. باب المندب… لقمةٌ قد تتحول إلى تخمة</a></li><li><a href="articles/article307.html">١٢. 🕊️ سفر حزقيال، البقرة الحمراء، وفارس</a></li><li><a href="articles/article310.html">١٣. 🥾 فقه الحذاء السلطاني: عندما يتغيّر حكم الجهاد بتغيّر اتجاه القبلة السياسية</a></li><li><a href="articles/article313.html">١٤. 🦅🐍 طَيْرُ ابْنِ بَرْمَان... نسخة ترامب وابن سلمان!</a></li><li><a href="articles/article363.html">١٥. ليس هذا إسلام محمد ﷺ</a></li><li><a href="articles/article364.html">١٦. حين ينكسر قوس فارس: إيران بين نبوءات عيلام وتحولات الشرق الأوسط</a></li><li><a href="articles/article394.html">١٧. بين دعوى الإجماع وحقيقة الخلاف: هل كل مخالف في مسألة الخروج على الحاكم من الخوارج؟</a></li>
-<li><a href="articles/article504.html">١٨. ليس كل خروجٍ على الحاكم خروجاً على الدين: الخوارج بين الحقيقة العقدية والتوظيف السياسي</a></li></ul></div><div class="sm-group"><div class="sm-group-name">٦. باب سيرة الخلفاء الراشدين</div><ul class="sm-links">
+<li><a href="articles/article432.html">٢. بيت المقدس في ميزان النبوة... حين يصبح امتلاك شبر من الأرض أغلى من الدنيا</a></li></ul></div><div class="sm-group"><button aria-controls="smg-107" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥. باب نقد الواقع السياسي المعاصر</span><span class="sm-verse">٢٠ مقالاً</span></button>
+<ul class="sm-links" id="smg-107"><li><a href="articles/article242.html">١. «تمام العيش»... عندما تصصبح المظالم مجرد إشعارات يجب كتمها! 😂📵</a></li><li><a href="articles/article241.html">٢. اسكت عن فساد الحاكم… وإلا أصبحتَ من الخوارج!</a></li><li><a href="article24-alqab-mamlaka.html">٣. ألقاب مملكة ليست في مواضعها</a></li><li><a href="article164.html">٤. اتفاقية "الخيبة المشتركة"… تحالف للدفاع عن كل شيء إلا القدس!</a></li><li><a href="article207.html">٥. الطَّرِيقُ إِلَى سَرَابِ أَنْقَرَةَ: سَنَوَاتُ التِّيهِ فِي صَحَرَاءِ الأُرْدُوغَانِيَّةِ</a></li><li><a href="article216.html">٦. حِينَ تَتَحَوَّلُ قَاعِدَةُ «أَخَفِّ الضَّرَرَيْنِ» إِلَى جِسْرٍ لِتَمْكِينِ الضَّرَرِ الأَكْبَرِ</a></li><li><a href="article229.html">٧. سيفُ السُّنّة في المولد… وغمدُه في موسم الرياض!</a></li><li><a href="articles/article236.html">٨. مسلمٌ يمشي بمحاذاة الحائط… حتى لا تصيبه الحقيقة!</a></li><li><a href="articles/article250.html">٩. 🔪🇮🇷 ترامب وموس إيران: عندما يتحول «بلاع الموس» إلى سياسة دولية 😂🌎💣</a></li><li><a href="articles/article283.html">١٠. ⚔️🔥 اليمن على حافة التحول الكبير</a></li><li><a href="articles/article298.html">١١. باب المندب… لقمةٌ قد تتحول إلى تخمة</a></li><li><a href="articles/article307.html">١٢. 🕊️ سفر حزقيال، البقرة الحمراء، وفارس</a></li><li><a href="articles/article310.html">١٣. 🥾 فقه الحذاء السلطاني: عندما يتغيّر حكم الجهاد بتغيّر اتجاه القبلة السياسية</a></li><li><a href="articles/article313.html">١٤. 🦅🐍 طَيْرُ ابْنِ بَرْمَان... نسخة ترامب وابن سلمان!</a></li><li><a href="articles/article363.html">١٥. ليس هذا إسلام محمد ﷺ</a></li><li><a href="articles/article364.html">١٦. حين ينكسر قوس فارس: إيران بين نبوءات عيلام وتحولات الشرق الأوسط</a></li><li><a href="articles/article394.html">١٧. بين دعوى الإجماع وحقيقة الخلاف: هل كل مخالف في مسألة الخروج على الحاكم من الخوارج؟</a></li>
+<li><a href="articles/article504.html">١٨. ليس كل خروجٍ على الحاكم خروجاً على الدين: الخوارج بين الحقيقة العقدية والتوظيف السياسي</a></li><li><a href="articles/article526.html">١٩. إسلام سايكس بيكو… حين قُسِّمت الأمة فقُسِّم معها بيت المال!</a></li><li><a href="articles/article532.html">٢٠. الإنكار العلني على الحاكم: هل هو محرّم شرعًا أم أن تحريمه اجتهادٌ متأخر؟</a></li></ul></div><div class="sm-group"><button aria-controls="smg-108" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦. باب سيرة الخلفاء الراشدين</span><span class="sm-verse">١ مقالاً</span></button>
+<ul class="sm-links" id="smg-108">
 <li><a href="article17-ali-ibn-abi-talib.html">١. أمير المؤمنين علي المبتلى المظلوم</a></li>
-</ul></div><div class="sm-group"><div class="sm-group-name">٧. باب الاقتصاد والفساد</div><ul class="sm-links">
+</ul></div><div class="sm-group"><button aria-controls="smg-109" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧. باب الاقتصاد والفساد</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-109">
 <li><a href="article9-hina-tustanzaf.html">١. حين تُستنزف المليارات</a></li>
 <li><a href="articles/article239.html">٢. «اللعنة بالتقسيط»… حين يصبح الربا حلالًا بمرسوم، ويصبح العلماء موظفي علاقات عامة!</a></li>
 <li><a href="articles/article412.html">٣. سبأ بين النعمة والبطر: حين يتحول الرخاء إلى نقمة، ويصبح طلب الزيادة سببًا في زوال النعمة</a></li>
-</ul></div><div class="sm-group"><div class="sm-group-name">٨. باب شمول الشريعة وحاكمية الشرع</div><ul class="sm-links">
+</ul></div><div class="sm-group"><button aria-controls="smg-110" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٨. باب شمول الشريعة وحاكمية الشرع</span><span class="sm-verse">٥ مقالاً</span></button>
+<ul class="sm-links" id="smg-110">
 <li><a href="article113.html">١. ومن أحسن من الله حكماً</a></li>
 <li><a href="article190.html">٢. بين فقه الصبر على الجور وفقه مقاومة الكفر: هل يجوز اختزال كلام الأئمة في شعار «لا خروج أبداً»؟</a></li>
-<li><a href="articles/article442.html">٣. الخَالِقُ هُوَ اللهُ، فَلَهُ الْمُلْكُ وَلَهُ الْحُكْمُ وَالْأَمْرُ</a></li><li><a href="articles/article459.html">٤. حين تتحول الوسيلة إلى تنازل عن الغاية… حوار في شرعية المشاركة السياسية والبرلمانية</a></li></ul></div></div></div>
-<div class="sm-branch" style="--bc:#0A192F">
+<li><a href="articles/article442.html">٣. الخَالِقُ هُوَ اللهُ، فَلَهُ الْمُلْكُ وَلَهُ الْحُكْمُ وَالْأَمْرُ</a></li><li><a href="articles/article459.html">٤. حين تتحول الوسيلة إلى تنازل عن الغاية… حوار في شرعية المشاركة السياسية والبرلمانية</a></li><li><a href="articles/article522.html">٥. وليُّ الأمر الذي يشرّع من عنده... وعلى الناس الطاعة!</a></li></ul></div></div></div>
+<div class="sm-branch" style="--bc:#001739">
 <button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٧. فرعُ المقالات التهكمية والساخرة <span class="sm-count">٢٥ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب نقد النفاق الاجتماعي</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-111" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب نقد النفاق الاجتماعي</span><span class="sm-verse">١١ مقالاً</span></button>
+<ul class="sm-links" id="smg-111">
 <li><a href="article56.html">١. كازانوفا... ولكن بعمامة!</a></li>
 <li><a href="article180.html">٢. موسم الصيد السياسي: عند بعض الناس الحيوان يُؤكل… وعند بعضهم يُعبد… وعندنا يُنتخب!</a></li>
 <li><a href="article231.html">٣. موانع التكفير الجديدة: المشيخة و«خدمة وليّ الأمر»!</a></li>
@@ -794,7 +911,8 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article346.html">١٠. ارفع رأسك يا أخي... بس شوف المجاري أولاً!</a></li>
 
 <li><a href="articles/article368.html">١١. 🇮🇶💵 الدينار العراقي في الإنعاش… والبيضة صارت من علية القوم! 🥚😂</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢. باب نقد الخطاب الديني المتساهل</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-112" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب نقد الخطاب الديني المتساهل</span><span class="sm-verse">١٠ مقالاً</span></button>
+<ul class="sm-links" id="smg-112">
 <li><a href="article109.html">١. الهيئة العامة لتطبيع الكبائر</a></li>
 <li><a href="articles/article265.html">٢. حضرة الشاويش عبدالعزيز الريس… عندما يصبح السجن شهادةَ بطولة!</a></li>
 <li><a href="articles/article266.html">٣. شرعنة القتل بالإمضاءات… حين يصبح ختم الورقة أطول من عمر الإنسان!</a></li><li><a href="articles/article287.html">٤. 😂 جهادُ «محاسن ولاة الأمر»… حتى لا يبقى للحاكم عيبٌ واحد!</a></li><li><a href="articles/article316.html">٥. 🚽💣 مملكة الاستنجاء العظمى</a></li><li><a href="articles/article319.html">٦. 🎭😂 شيوخ… لكن ظرفاء!</a></li>
@@ -802,24 +920,27 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article356.html">٨. 🕌📢 مؤامرة «نُودِيَ» على صلاة الجمعة! 🤣</a></li>
 <li><a href="articles/article370.html">٩. 😂📢 فقه الذنوب بالجملة… وغزة تدفع الفاتورة وحدها! 🤦‍♂️💸</a></li><li><a href="articles/article508.html">١٠. 😂🇺🇸 الإسلام الأمريكي… سواكٌ في اليد، وعرشُ الطاغية فوق الرأس! 🤡</a></li></ul></div>
 
-<div class="sm-group"><div class="sm-group-name">٣. باب السخرية السياسية ونقد الاستبداد</div><ul class="sm-links"><li><a href="articles/article378.html">١. عربان الخليج وصواريخ الذاكرة المثقوبة: من موّل صدام بالأمس يبكي على صواريخ اليوم!</a></li><li><a href="articles/article379.html">٢. جمعية الرفق بالحُكّام: الدليل الوطني لحماية مؤخرة الكرسي من مؤامرات الشعب!</a></li><li><a href="articles/article383.html">٣. 🤡👑 جمعية الرفق بالسلطان — 🪑🐑 مؤسسة حماية العروش من أنين الجائعين ودموع المظلومين!</a></li><li><a href="articles/article384.html">٤. 😂🏆 جمهورية «السمع والطاعة»: إذا عطس الحاكم وجب على الشعب أن يقول: الحمد لله! 🤡🎺 — ردٌّ ساخر على أحمد حكمي وخطاب الطاعة الذي لا يعرف سقفًا ولا فرامل!</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-113" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب السخرية السياسية ونقد الاستبداد</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-113"><li><a href="articles/article378.html">١. عربان الخليج وصواريخ الذاكرة المثقوبة: من موّل صدام بالأمس يبكي على صواريخ اليوم!</a></li><li><a href="articles/article379.html">٢. جمعية الرفق بالحُكّام: الدليل الوطني لحماية مؤخرة الكرسي من مؤامرات الشعب!</a></li><li><a href="articles/article383.html">٣. 🤡👑 جمعية الرفق بالسلطان — 🪑🐑 مؤسسة حماية العروش من أنين الجائعين ودموع المظلومين!</a></li><li><a href="articles/article384.html">٤. 😂🏆 جمهورية «السمع والطاعة»: إذا عطس الحاكم وجب على الشعب أن يقول: الحمد لله! 🤡🎺 — ردٌّ ساخر على أحمد حكمي وخطاب الطاعة الذي لا يعرف سقفًا ولا فرامل!</a></li></ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#d97706">
-<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٨. فرعُ المناظرات والردود <span class="sm-count">٤١ مقالاً</span></button>
+<div class="sm-branch" style="--bc:#844600">
+<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٨. فرعُ المناظرات والردود <span class="sm-count">٤٣ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب العقيدة واليقين</div><ul class="sm-links"><li><a href="article54.html">١. من أوائل الإيمان إلى كمال اليقين</a></li><li><a href="articles/article303.html">٢. 😂⚰️ ملحدٌ يخافُ من الله!… حين ينهارُ الإلحادُ عند بابِ الموت 🚪💀</a></li><li><a href="articles/article328.html">٣. خشيةُ الرجل لا جهلُه</a></li><li><a href="articles/article381.html">٤. حين يتحوّل الغيب إلى تشخيص: قراءة نقدية في دعوى تلبُّس الجن بالإنسان</a></li><li><a href="articles/article397.html">٥. المناظرة الكبرى في عذاب القبر: شبهات منكري عذاب القبر والجواب عنها من القرآن والسنة</a></li><li><a href="articles/article398.html">٦. عذاب القبر بين القرآن والسنة</a></li><li><a href="articles/article399.html">٧. عذاب القبر بين صراحة القرآن وبيان السنة</a></li><li><a href="articles/article427.html">٨. لماذا يهاجم الإلحاد الإسلام بهذه الضراوة؟ وهل الإسلام هو الحصن الأخير أمام إنكار وجود الله؟</a></li><li><a href="articles/article458.html">٩. حواري مع مدخلي… يحاكم سيد قطب ولم يقرأ له كتابًا!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢. باب أصول الفقه والأعذار الشرعية</div><ul class="sm-links">
-<li><a href="article44.html">١. الجهل عذر أم تقصير؟</a></li>
+<div class="sm-group"><button aria-controls="smg-114" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب العقيدة واليقين</span><span class="sm-verse">١١ مقالاً</span></button>
+<ul class="sm-links" id="smg-114"><li><a href="article54.html">١. من أوائل الإيمان إلى كمال اليقين</a></li><li><a href="articles/article303.html">٢. 😂⚰️ ملحدٌ يخافُ من الله!… حين ينهارُ الإلحادُ عند بابِ الموت 🚪💀</a></li><li><a href="articles/article328.html">٣. خشيةُ الرجل لا جهلُه</a></li><li><a href="articles/article381.html">٤. حين يتحوّل الغيب إلى تشخيص: قراءة نقدية في دعوى تلبُّس الجن بالإنسان</a></li><li><a href="articles/article397.html">٥. المناظرة الكبرى في عذاب القبر: شبهات منكري عذاب القبر والجواب عنها من القرآن والسنة</a></li><li><a href="articles/article398.html">٦. عذاب القبر بين القرآن والسنة</a></li><li><a href="articles/article399.html">٧. عذاب القبر بين صراحة القرآن وبيان السنة</a></li><li><a href="articles/article427.html">٨. لماذا يهاجم الإلحاد الإسلام بهذه الضراوة؟ وهل الإسلام هو الحصن الأخير أمام إنكار وجود الله؟</a></li><li><a href="articles/article458.html">٩. حواري مع مدخلي… يحاكم سيد قطب ولم يقرأ له كتابًا!</a></li><li><a href="articles/article523.html">١٠. من خلقنا؟ ولماذا خُلقنا؟</a></li><li><a href="articles/article524.html">١١. من إنكار الخالق إلى السؤال عن الغاية… رحلة الإلحاد بين غواية الشيطان وحجج العقل ونور الوحي</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-115" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب أصول الفقه والأعذار الشرعية</span><span class="sm-verse">٢٠ مقالاً</span></button>
+<ul class="sm-links" id="smg-115"><li><a href="article44.html">١. الجهل عذر أم تقصير؟</a></li>
 <li><a href="article217.html">٢. التأويل بين العذر والإنكار</a></li>
 <li><a href="article234.html">٣. ردٌّ على من يحتج بقصة بني إسرائيل على العذر بالجهل في الشرك بالله</a></li>
-<li><a href="articles/article255.html">٤. عُذْرُ الجَهْلِ وَالتَّأْوِيلِ... لَكِنْ لَيْسَ لِلْمُخَالِفِينَ!</a></li>
-<li><a href="articles/article256.html">٥. عُذْرُ الجَهْلِ وَالتَّأْوِيلِ... لَكِنْ لَيْسَ لِلْمُخَالِفِينَ!</a></li>
-<li><a href="articles/article257.html">٦. عذرُ الجهل والتأويل... إلا إذا خالفناهم!</a></li>
-<li><a href="articles/article258.html">٧. «ذَاتُ أَنْوَاط» ليست صكًّا مفتوحًا لعذر الجهل في الشرك!</a></li>
-<li><a href="articles/article261.html">٨. حديث «ذات أنواط» بين دلالة النص ومبالغة الاستدلال</a></li>
-<li><a href="articles/article235.html">٩. حين يتحول التشريع إلى خصومة مع الوحي: «أَمْ لَهُمْ شُرَكَاءُ شَرَعُوا لَهُم...»</a></li>
+<li><a href="articles/article235.html">٤. حين يتحول التشريع إلى خصومة مع الوحي: «أَمْ لَهُمْ شُرَكَاءُ شَرَعُوا لَهُم...»</a></li>
+<li><a href="articles/article255.html">٥. عُذْرُ الجَهْلِ وَالتَّأْوِيلِ... لَكِنْ لَيْسَ لِلْمُخَالِفِينَ!</a></li>
+<li><a href="articles/article256.html">٦. عُذْرُ الجَهْلِ وَالتَّأْوِيلِ... لَكِنْ لَيْسَ لِلْمُخَالِفِينَ!</a></li>
+<li><a href="articles/article257.html">٧. عذرُ الجهل والتأويل... إلا إذا خالفناهم!</a></li>
+<li><a href="articles/article258.html">٨. «ذَاتُ أَنْوَاط» ليست صكًّا مفتوحًا لعذر الجهل في الشرك!</a></li>
+<li><a href="articles/article261.html">٩. حديث «ذات أنواط» بين دلالة النص ومبالغة الاستدلال</a></li>
 <li><a href="articles/article281.html">١٠. ⚔️📖 بين ظاهر النص وفقه الغيب: هل كل تأويل تحريف؟ 📖⚔️</a></li>
-<li><a href="articles/article284.html">١١. 🎭📚 فقه الاستضعاف... أم فقه الاستسلام؟!</a></li><li><a href="articles/article294.html">١٢. أهل الفترة بين قيام الحجة والامتحان يوم القيامة</a></li>
+<li><a href="articles/article284.html">١١. 🎭📚 فقه الاستضعاف... أم فقه الاستسلام؟!</a></li>
+<li><a href="articles/article294.html">١٢. أهل الفترة بين قيام الحجة والامتحان يوم القيامة</a></li>
 <li><a href="articles/article329.html">١٣. حديثُ الليثيِّين ليس دليلاً على العذر بالجهل: بين حقيقة الرضا، واستقلال المال، ودقة فهم كلام العلماء</a></li>
 <li><a href="articles/article333.html">١٤. حديث الرجل الذي أمر بحرقه.. هل هو دليل على العذر بالجهل في الشرك الأكبر؟</a></li>
 <li><a href="articles/article334.html">١٥. حين لا تكون النية الحسنة ميزانًا للحق: هل التأويل مانعٌ مطلق من المؤاخذة والتكفير؟</a></li>
@@ -827,24 +948,26 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article347.html">١٧. أصل الحاكمية بين محكمات القرآن ومتاهة التدليس</a></li>
 <li><a href="articles/article350.html">١٨. إذا أُغلق باب التحاكم إلى الطاغوت.. فأين البديل؟</a></li>
 <li><a href="articles/article357.html">١٩. حين يُراد إسقاط السنة: من إنكار الجمعة إلى تعطيل الدين</a></li>
-<li><a href="articles/article366.html">٢٠. عصر المعرفة وسقوط حجة الجهل؟</a></li>
-</ul></div>
-<div class="sm-group"><div class="sm-group-name">٣. باب أدب الاختلاف والوحدة</div><ul class="sm-links">
+<li><a href="articles/article366.html">٢٠. عصر المعرفة وسقوط حجة الجهل؟</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-116" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب أدب الاختلاف والوحدة</span><span class="sm-verse">٨ مقالاً</span></button>
+<ul class="sm-links" id="smg-116">
 <li><a href="article84.html">١. جمهورية "ما رأيك في فلان؟!"</a></li>
 <li><a href="article159.html">٢. رد على "الحلم العربي"... الحقيقة الإسلامية</a></li>
 <li><a href="article174.html">٣. "ستفترق أمتي" — دراسة حديثية وفقهية في حقيقة الفرقة الناجية وطريق الوحدة</a></li><li><a href="articles/article466.html">٤. من طعن في الصحابة فقد طعن في شهادة القرآن لهم</a></li><li><a href="articles/article467.html">٥. حسبك الله، وأيّدك بالصحابة، وألّف بين قلوبهم</a></li><li><a href="articles/article487.html">٦. بين صحة السند وإشكال المتن</a></li><li><a href="articles/article488.html">٧. حديث «الحسن والحسين سيدا شباب أهل الجنة» بين صحة الإسناد وإشكالات المتن</a></li><li><a href="articles/article489.html">٨. بأيِّ دينٍ تطعنون في إيمان الصحابة؟</a></li>
 </ul></div>
-<div class="sm-group"><div class="sm-group-name">٤. باب التاريخ الإسلامي الحقيقي</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-117" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤. باب التاريخ الإسلامي الحقيقي</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-117">
 <li><a href="article153.html">١. سلسلة التأريخ الإسلامي الحقيقي (١) — سومنات... حين يتكلم التاريخ ويصمت التزييف</a></li>
 <li><a href="article154.html">٢. الدولة العثمانية ومعركة موهاكس</a></li>
 <li><a href="articles/article311.html">٣. 🎭 من اخترع التشيع؟ محكمة التاريخ تبحث عن المتهم الفارسي!</a></li>
 <li><a href="articles/article507.html">٤. الخوارج بين حقيقة التاريخ وسلاح الاتهام السياسي… من يملك حق إطلاق هذا الوصف؟</a></li>
 </ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#047857">
-<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٩. فرعُ الرقائق والسلوك <span class="sm-count">٦٤ مقالاً</span></button>
+<div class="sm-branch" style="--bc:#006247">
+<button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ٩. فرعُ الرقائق والسلوك <span class="sm-count">٦٦ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب أهوال القيامة</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-118" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب أهوال القيامة</span><span class="sm-verse">١٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-118">
 <li><a href="article23-sayaalam.html">١. وسيعلم حين ينكشف الغطاء</a></li>
 <li><a href="article233.html">٢. الخوف العاصم: حين يوقظك «اليوم العظيم» قبل أن تزلَّ القدم</a></li>
 <li><a href="articles/article362.html">٣. يَوْمَ تُثْقِلُكَ أَوْزَارُكَ… لَنْ يَحْمِلَ عَنْكَ أَحَدٌ</a></li>
@@ -852,12 +975,14 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article414.html">٦. ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
 <li><a href="articles/article434.html">٧. نَاكِسُو رُؤُوسِهِمْ... حين ينتهي زمن المكابرة ويبدأ زمن الحسرة</a></li><li><a href="articles/article471.html">٨. يوم تتبرأ الأمم من أتباعها</a></li>
 <li><a href="articles/article496.html">٩. حين يعترفون بالحقيقة بعد فوات الأوان!</a></li><li><a href="articles/article515.html">١٠. يوم القيامة… حين يبحث الناس عمّن يشفع لهم، ولا يقول الأنبياء إلا: نفسي نفسي!</a></li><li><a href="articles/article516.html">١١. جَهَنَّمُ تَرَاهُمْ مِنْ بَعِيدٍ… حين يصبح العذاب صوتاً يسبق النار!</a></li><li><a href="articles/article517.html">١٢. يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِي النَّارِ… حين يكتشف الأتباع أن طاعة الطواغيت كانت طريقهم إلى الهلاك!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٢. باب الموت والاستعداد له</div><ul class="sm-links">
+<div class="sm-group"><button aria-controls="smg-119" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٢. باب الموت والاستعداد له</span><span class="sm-verse">١٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-119">
 <li><a href="article20-sakrat-almawt.html">١. حين تنطفئ الأصوات ولا يبقى إلا العمل</a></li>
 <li><a href="articles/article339.html">٢. قاعة الامتحان وثمن الجنة وسلاح الصبر</a></li>
 <li><a href="articles/article359.html">٣. إِنَّ إِلَيْنَا إِيَابَهُمْ… وَإِنَّ عَلَيْنَا حِسَابَهُمْ</a></li><li><a href="articles/article400.html">٤. خواطر السلجوقي: ما يبقى بعد الموت؟</a></li><li><a href="articles/article401.html">٥. فلسفة الحياة والموت</a></li><li><a href="articles/article404.html">٦. يا نفسُ، أَغَرَّكِ سرابُ الدنيا حتى نسيتِ يومَ اللقاء؟!</a></li><li><a href="articles/article414.html">٧. ماذا لو كانت حياتنا التي نعيشها الآن هي مجرد استعادةٍ لحياةٍ انتهت؟!</a></li>
 <li><a href="articles/article428.html">٨. ثلاث صور تختصر حقيقة الدنيا... بين زوال النعمة، وفساد الأذواق، وغفلة الإنسان عن الموت</a></li><li><a href="articles/article470.html">٩. الدنيا دارُ ممرٍّ، والآخرة دارُ القرار</a></li><li><a href="articles/article477.html">١٠. من سَكْرة الموت إلى سلام الخلود</a></li><li><a href="articles/article509.html">١١. لو أُعيد الموتى إلى يومٍ واحد من حياتهم… أيُّ يوم سيختارون؟!</a></li><li><a href="articles/article520.html">١٢. الدنيا العجوز القاتلة… كم من عريسٍ خدعته زينتها، ثم قتلته بيدها!</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٣. باب التوبة والرحمة</div><ul class="sm-links"><li><a href="article10-saraqathu-alrahma.html">١. جاء ليسرق الدنيا فسرقته الرحمة</a></li>
+<div class="sm-group"><button aria-controls="smg-120" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٣. باب التوبة والرحمة</span><span class="sm-verse">٩ مقالاً</span></button>
+<ul class="sm-links" id="smg-120"><li><a href="article10-saraqathu-alrahma.html">١. جاء ليسرق الدنيا فسرقته الرحمة</a></li>
 <li><a href="article183.html">٢. لا تجعل نفسكَ قاضيَ السماء… فمصائر العباد إلى الله</a></li>
 <li><a href="article196.html">٣. حِينَ غَلَبَتِ الرَّحمةُ الغَضَبَ: تأملات في قوله ﷺ «إِنَّ رَحْمَتِي غَلَبَتْ غَضَبِي»</a></li>
 <li><a href="article232.html">٤. حين يُفتح الصدر للنور: رحلة القلب من الاختناق إلى الهداية</a></li>
@@ -865,8 +990,10 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article391.html">٦. 🌿 خواطر السلجوقي: ﴿أَيَحْسَبُ أَنْ لَمْ يَرَهُ أَحَدٌ﴾</a></li>
 <li><a href="articles/article423.html">٧. لعلّ عملًا صالحًا يكون مفتاح دخولك الجنة</a></li>
 <li><a href="articles/article446.html">٨. حوار مع النفس... بين ندم الأمس ورجاء الغد</a></li><li><a href="articles/article468.html">٩. إذا نزغك الشيطان فاستعذ بالله... وابدأ من جديد</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٤. باب حقوق العباد والمعاملات</div><ul class="sm-links"><li><a href="article88.html">١. إلى من يهمه الأمر</a></li><li><a href="articles/article392.html">٢. 🌿 خواطر السلجوقي: ﴿فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ﴾</a></li></ul></div>
-<div class="sm-group"><div class="sm-group-name">٥. باب أعمال القلوب ومراتب النية</div><ul class="sm-links"><li><a href="article167.html">١. بين "همّ" و"نوى"... مسافة بين الخاطر والعزم والعهد مع الله</a></li>
+<div class="sm-group"><button aria-controls="smg-121" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٤. باب حقوق العباد والمعاملات</span><span class="sm-verse">٢ مقالاً</span></button>
+<ul class="sm-links" id="smg-121"><li><a href="article88.html">١. إلى من يهمه الأمر</a></li><li><a href="articles/article392.html">٢. 🌿 خواطر السلجوقي: ﴿فَمَا ظَنُّكُم بِرَبِّ الْعَالَمِينَ﴾</a></li></ul></div>
+<div class="sm-group"><button aria-controls="smg-122" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٥. باب أعمال القلوب ومراتب النية</span><span class="sm-verse">٢٦ مقالاً</span></button>
+<ul class="sm-links" id="smg-122"><li><a href="article167.html">١. بين "همّ" و"نوى"... مسافة بين الخاطر والعزم والعهد مع الله</a></li>
 <li><a href="articles/article338.html">٢. لا تُهلك نفسك أسفًا… — عتابُ النفس حين ننسى أعمارنا</a></li>
 <li><a href="articles/article385.html">٣. 🌿 حين يُخبِّئ الله الخيرَ في قلب الخيبة</a></li>
 <li><a href="articles/article386.html">٤. 🌿 حين تخفى الحكمة.. اطمئنَّ إلى حكمة الله</a></li>
@@ -883,28 +1010,31 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 <li><a href="articles/article438.html">١٥. الله جميل... فلا تدع قبح الحياة يُنسيك جماله</a></li>
 <li><a href="articles/article449.html">١٦. حين يغرق الإنسان في السؤال</a></li>
 <li><a href="articles/article452.html">١٧. 🌿 رِفقًا بنفسك... فليس كل ما يُتعب قلبك اليوم يستحق أن تحملَه إلى الغد!</a></li><li><a href="articles/article462.html">١٨. قلوب تتسع لكل شيء... إلا للثبات على الحق!</a></li><li><a href="articles/article463.html">١٩. هو الأول والآخر والظاهر والباطن</a></li><li><a href="articles/article478.html">٢٠. يا نفسُ… لا تجعلي ستر الله عليكِ جسرًا إلى الجرأة</a></li><li><a href="articles/article486.html">٢١. حين أبصرتُ لطائف الخضر بعد طول العمى</a></li>
-<li><a href="articles/article492.html">٢٢. حين تختنق الروح بين النفس والشيطان</a></li><li><a href="articles/article500.html">٢٣. حين يكون الحزن ثمنًا للنجاة... وتصبح الحكمة أبرد من الذكريات!</a></li><li><a href="articles/article519.html">٢٤. ﴿رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا﴾… حين يكون الله وليَّك، فلا خوفٌ من المستقبل ولا حزنٌ على ما فات</a></li></ul></div>
+<li><a href="articles/article492.html">٢٢. حين تختنق الروح بين النفس والشيطان</a></li><li><a href="articles/article500.html">٢٣. حين يكون الحزن ثمنًا للنجاة... وتصبح الحكمة أبرد من الذكريات!</a></li><li><a href="articles/article519.html">٢٤. ﴿رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا﴾… حين يكون الله وليَّك، فلا خوفٌ من المستقبل ولا حزنٌ على ما فات</a></li><li><a href="articles/article529.html">٢٥. حين يتحول العقل إلى محامٍ عن الهوى: وقفة تدبرية مع قوله تعالى ﴿وَكَانَ الْإِنسَانُ أَكْثَرَ شَيْءٍ جَدَلًا﴾</a></li><li><a href="articles/article530.html">٢٦. حين يكون الإنسان شاهداً على نفسه!</a></li></ul></div>
 
-<div class="sm-group"><div class="sm-group-name">٦. باب الدعاء والاستغفار وأوقات الإجابة</div><ul class="sm-links"><li><a href="articles/article393.html">١. 🌿 خواطر السلجوقي: في الثلث الأخير من الليل… باب الدعاء والرجاء</a></li><li><a href="articles/article405.html">٢. حين تتأخر الإجابة، ويأتي البلاء، ويُقبَض العمر… فثمّة رحمةٌ لا تراها العيون</a></li><li><a href="articles/article420.html">٣. مناجاة في الثلث الأخير من الليل... حين تنام العيون وتستيقظ الأرواح على باب الله</a></li>
+<div class="sm-group"><button aria-controls="smg-123" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٦. باب الدعاء والاستغفار وأوقات الإجابة</span><span class="sm-verse">٤ مقالاً</span></button>
+<ul class="sm-links" id="smg-123"><li><a href="articles/article393.html">١. 🌿 خواطر السلجوقي: في الثلث الأخير من الليل… باب الدعاء والرجاء</a></li><li><a href="articles/article405.html">٢. حين تتأخر الإجابة، ويأتي البلاء، ويُقبَض العمر… فثمّة رحمةٌ لا تراها العيون</a></li><li><a href="articles/article420.html">٣. مناجاة في الثلث الأخير من الليل... حين تنام العيون وتستيقظ الأرواح على باب الله</a></li>
 <li><a href="articles/article495.html">٤. 🕋 إلى الكهف يا إخوة ويا أخوات... حين تكون الرحمة والرشد أعظم من النجاة!</a></li>
-</ul></div><div class="sm-group"><div class="sm-group-name">٧. باب قيام الليل والعبادة</div><ul class="sm-links"><li><a href="articles/article395.html">١. إِنَّ نَاشِئَةَ اللَّيْلِ: قيام الليل ومجاهدة النفس واستقامة القول | خواطر السلجوقي</a></li><li><a href="articles/article420.html">٢. مناجاة في الثلث الأخير من الليل... حين تنام العيون وتستيقظ الأرواح على باب الله</a></li>
+</ul></div><div class="sm-group"><button aria-controls="smg-124" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>٧. باب قيام الليل والعبادة</span><span class="sm-verse">٣ مقالاً</span></button>
+<ul class="sm-links" id="smg-124"><li><a href="articles/article395.html">١. إِنَّ نَاشِئَةَ اللَّيْلِ: قيام الليل ومجاهدة النفس واستقامة القول | خواطر السلجوقي</a></li><li><a href="articles/article420.html">٢. مناجاة في الثلث الأخير من الليل... حين تنام العيون وتستيقظ الأرواح على باب الله</a></li>
 <li><a href="articles/article441.html">٣. ﴿مَقَامُ الْمُحْسِنِينَ﴾</a></li></ul></div>
 </div></div>
-<div class="sm-branch" style="--bc:#4f46e5">
+<div class="sm-branch" style="--bc:#3326FF">
 <button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ١٠. فرعُ الطب النبوي والتداوي <span class="sm-count">٠ مقالاً</span></button>
 <div class="sm-branch-body">
 </div></div>
-<div class="sm-branch" style="--bc:#0284C7">
+<div class="sm-branch" style="--bc:#005B8A">
 <button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> ١١. فرعُ تعبير الرؤى وتفسير الأحلام <span class="sm-count">١٦ مقالاً</span></button>
 <div class="sm-branch-body">
-<div class="sm-group"><div class="sm-group-name">١. باب منهج تعبير الرؤى وفقه القرائن</div><ul class="sm-links"><li><a href="articles/article348.html">١. منهجنا في تعبير الرؤى — من فهم القصة إلى فقه القرائن والمستندات</a></li><li><a href="articles/article352.html">٢. منهجنا في تفسير الرؤى: دقة القرائن ومعرفة زمن التحقق</a></li><li><a href="articles/article355.html">٣. حين تتداخل الرؤيا والحقيقة</a></li><li><a href="articles/article358.html">٤. حين يتكلم المنام بلغة القرائن</a></li><li><a href="articles/article361.html">٥. الرمز الشاذ في الرؤيا: التفصيل الذي يبدو زائداً وقد يكون رأس الخيط</a></li><li><a href="articles/article372.html">٦. الرمز الشاذ في الرؤيا: التفصيل الذي يبدو زائداً وقد يكون رأس الخيط</a></li><li><a href="articles/article373.html">٧. الرمز المخفي في تفسير المنام: ما الذي تقوله الرؤيا دون أن تنطق به؟</a></li><li><a href="articles/article376.html">٨. رؤية النبي ﷺ في المنام: بين دلالة الحديث وضوابط التعبير وإشكالية التحقق من الرؤيا</a></li><li><a href="articles/article382.html">٩. 📚 من مفاتيح التعبير عن الرؤى: رمزُ المحور، حين تدور أحداث المنام حول تفصيلٍ واحد</a></li><li><a href="articles/article429.html">١٠. ثلاث صور في منام واحد... حوار بين الرؤيا وحقيقة الدنيا</a></li><li><a href="articles/article464.html">١١. منهجنا في تعبير الرؤى: ربط التفاصيل بالوحي والدليل</a></li><li><a href="articles/article465.html">١٢. منهج المستندات المتتابعة في تعبير الرؤى</a></li><li><a href="articles/article481.html">١٣. مفاتيح التعبير الصحيح للرؤى: بين الدلالة اللغوية والشرعية والعرفية في القرآن والسنة</a></li><li><a href="articles/article482.html">١٤. منهجنا في تفسير الرؤى: من علوم القرآن والسنة إلى فقه الرموز ودلالات الألفاظ</a></li><li><a href="articles/article483.html">١٥. قاعدة الاستصحاب وكيفية تطبيقها في تفسير الرؤى</a></li>
+<div class="sm-group"><button aria-controls="smg-125" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>١. باب منهج تعبير الرؤى وفقه القرائن</span><span class="sm-verse">١٦ مقالاً</span></button>
+<ul class="sm-links" id="smg-125"><li><a href="articles/article348.html">١. منهجنا في تعبير الرؤى — من فهم القصة إلى فقه القرائن والمستندات</a></li><li><a href="articles/article352.html">٢. منهجنا في تفسير الرؤى: دقة القرائن ومعرفة زمن التحقق</a></li><li><a href="articles/article355.html">٣. حين تتداخل الرؤيا والحقيقة</a></li><li><a href="articles/article358.html">٤. حين يتكلم المنام بلغة القرائن</a></li><li><a href="articles/article361.html">٥. الرمز الشاذ في الرؤيا: التفصيل الذي يبدو زائداً وقد يكون رأس الخيط</a></li><li><a href="articles/article372.html">٦. الرمز الشاذ في الرؤيا: التفصيل الذي يبدو زائداً وقد يكون رأس الخيط</a></li><li><a href="articles/article373.html">٧. الرمز المخفي في تفسير المنام: ما الذي تقوله الرؤيا دون أن تنطق به؟</a></li><li><a href="articles/article376.html">٨. رؤية النبي ﷺ في المنام: بين دلالة الحديث وضوابط التعبير وإشكالية التحقق من الرؤيا</a></li><li><a href="articles/article382.html">٩. 📚 من مفاتيح التعبير عن الرؤى: رمزُ المحور، حين تدور أحداث المنام حول تفصيلٍ واحد</a></li><li><a href="articles/article429.html">١٠. ثلاث صور في منام واحد... حوار بين الرؤيا وحقيقة الدنيا</a></li><li><a href="articles/article464.html">١١. منهجنا في تعبير الرؤى: ربط التفاصيل بالوحي والدليل</a></li><li><a href="articles/article465.html">١٢. منهج المستندات المتتابعة في تعبير الرؤى</a></li><li><a href="articles/article481.html">١٣. مفاتيح التعبير الصحيح للرؤى: بين الدلالة اللغوية والشرعية والعرفية في القرآن والسنة</a></li><li><a href="articles/article482.html">١٤. منهجنا في تفسير الرؤى: من علوم القرآن والسنة إلى فقه الرموز ودلالات الألفاظ</a></li><li><a href="articles/article483.html">١٥. قاعدة الاستصحاب وكيفية تطبيقها في تفسير الرؤى</a></li>
 <li><a href="articles/article497.html">١٦. حكايتي مع تفسير الأحلام</a></li></ul></div>
-</div></div><div class="sm-branch" style="--bc:#6b1f35">
+</div></div><div class="sm-branch" style="--bc:#8A0028">
 <button aria-expanded="false" class="sm-branch-h" type="button"><span class="sm-arrow">▾</span> سؤال وجواب <span class="sm-count">٢١ سؤالًا وجوابًا</span></button>
 <div class="sm-branch-body">
 <div class="sm-group">
-<div class="sm-group-name">الأسئلة والأجوبة المنشورة</div>
-<ul class="sm-links">
+<button aria-controls="smg-126" aria-expanded="false" class="sm-group-name" type="button"><span aria-hidden="true" class="sm-arrow">▾</span><span>الأسئلة والأجوبة المنشورة</span><span class="sm-verse">٢١ مقالاً</span></button>
+<ul class="sm-links" id="smg-126">
 <li><a href="qa/001.html">١. كيف نجمع بين قوله تعالى: ﴿قُلُوبٌ يَعْقِلُونَ بِهَا﴾ وكون الدماغ مركز التفكير؟</a></li>
 <li><a href="qa/002.html">٢. هل قلوب بني آدم بين أصبعين من أصابع الرحمن على الحقيقة؟</a></li>
 <li><a href="qa/003.html">٣. ما صحة حديث «استفت قلبك ولو أفتاك الناس» وما معناه الصحيح؟</a></li>
@@ -937,7 +1067,7 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
 
 <button class="to-top-btn" id="toTopBtn" type="button" aria-label="الرجوع إلى أعلى الصفحة" title="إلى أعلى">↑</button>
 <footer>
-<div class="fb">مَوْسُوعَةُ <span style="color:#E8CD6E;">السَّلْجُوقِي</span> التَّدَبُّرِيَّةُ</div>
+<div class="fb">مَوْسُوعَةُ <span style="color:#FFDA57;">السَّلْجُوقِي</span> التَّدَبُّرِيَّةُ</div>
 <p>© جميع الحقوق محفوظة لـ علي خليل عباس السلجوقي التركماني الليلاني</p>
 </footer>
 
@@ -982,7 +1112,21 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
     });
   });
 
+  function setGroup(group,open){
+    group.classList.toggle('open',open);
+    var gh=group.querySelector('.sm-group-name');
+    if(gh) gh.setAttribute('aria-expanded',open?'true':'false');
+  }
+
+  document.querySelectorAll('.sm-group-name').forEach(function(head){
+    head.addEventListener('click',function(){
+      var group=head.closest('.sm-group');
+      setGroup(group,!group.classList.contains('open'));
+    });
+  });
+
   document.getElementById('expandAll').addEventListener('click',function(){
+    document.querySelectorAll('.sm-group').forEach(function(group){setGroup(group,true);});
     document.querySelectorAll('.sm-branch').forEach(function(branch){
       branch.classList.add('open');
       var h=branch.querySelector('.sm-branch-h');
@@ -991,6 +1135,7 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
   });
 
   document.getElementById('collapseAll').addEventListener('click',function(){
+    document.querySelectorAll('.sm-group').forEach(function(group){setGroup(group,false);});
     document.querySelectorAll('.sm-branch').forEach(function(branch){
       branch.classList.remove('open');
       var h=branch.querySelector('.sm-branch-h');
@@ -1084,6 +1229,7 @@ body.dark .sm-ayah-pill{background:#203A54;color:#FFFFFF;border-color:#E8BC60;bo
         });
 
         group.classList.toggle('sm-hidden',!groupHasMatch);
+        if(q && groupHasMatch) setGroup(group,true);
       });
 
       /* Some branches may contain direct .sm-links outside .sm-group. */
