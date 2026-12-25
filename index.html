@@ -9891,10 +9891,13 @@ function checkForUpdates(){
       var data = await response.json();
       var allResources = getContentList(data);
       var pagesResult = await downloadAllResources(allResources);
+      // يُحفظ رقم الإصدار فور اكتمال المقالات والأسئلة، ولا ينتظر فحص الصور والملفات المساندة.
+      var content = [].concat(data.articles || [], data.questions || []);
+      var missingContent = pagesResult.failed.filter(function(path){ return content.indexOf(path) !== -1; });
+      if(!missingContent.length && typeof window.acknowledgeLatestVersion === 'function'){ window.acknowledgeLatestVersion(data.version, data.questionsVersion); }
       var discoveredAssets = await collectLocalAssetsFromPages(allResources);
       var assetResult = discoveredAssets.length ? await downloadAllResources(discoveredAssets) : {total:0,saved:0,downloaded:0,failed:[]};
       var finalResult = {total:pagesResult.total+assetResult.total, saved:pagesResult.saved+assetResult.saved, downloaded:pagesResult.downloaded+assetResult.downloaded, failed:pagesResult.failed.concat(assetResult.failed)};
-      if(!finalResult.failed.length && typeof window.acknowledgeLatestVersion === 'function'){ window.acknowledgeLatestVersion(data.version, data.questionsVersion); }
       return finalResult;
     }catch(error){
       setProgress('تعذّر إكمال تنزيل الموسوعة', 'تحقّق من اتصال الإنترنت ومساحة التخزين، ثم أعد المحاولة.');
